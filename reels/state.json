@@ -4767,6 +4767,19 @@
       "attempted_at": "2026-11-28T19:51:01.906864+05:30",
       "media_id": "18387100426237680",
       "published_at": "2026-11-28T19:51:09.868989+05:30"
+    },
+    "CAL-2026-11-28-2130-dsa": {
+      "id": "CAL-2026-11-28-2130-dsa",
+      "date": "2026-11-29",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 40,
+      "caption": "You can save $20 on Nimble\u2019s splittable 10,000mAh power bank right now\n\nThanks to a lingering Black Friday promo, Nimble\u2019s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off)\u2026\n\nSource: The Verge (theverge.com) \u00b7 28 Nov 2026\nRead the full story: https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17899841619522936",
+      "status": "publishing",
+      "attempted_at": "2026-11-29T00:03:08.272562+05:30",
+      "news_url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale"
     }
   }
 }
