@@ -4827,6 +4827,19 @@
       "news_url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
       "media_id": "18119681585276427",
       "published_at": "2026-11-29T08:04:49.972984+05:30"
+    },
+    "CAL-2026-11-29-0930-automation": {
+      "id": "CAL-2026-11-29-0930-automation",
+      "date": "2026-11-29",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 44,
+      "caption": "Govee\u2019s smart outdoor lights are 30 percent off just in time for the holidays\n\nIf you\u2019re starting to decorate for the holidays, Govee\u2019s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black\u2026\n\nSource: The Verge (theverge.com) \u00b7 29 Nov 2026\nRead the full story: https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17899905774522936",
+      "status": "publishing",
+      "attempted_at": "2026-11-29T09:32:27.127246+05:30",
+      "news_url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale"
     }
   }
 }
