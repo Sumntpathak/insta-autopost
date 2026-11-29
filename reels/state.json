@@ -4857,6 +4857,19 @@
       "news_url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
       "media_id": "17956952241312026",
       "published_at": "2026-11-29T11:03:22.200802+05:30"
+    },
+    "CAL-2026-11-29-1230-dsa": {
+      "id": "CAL-2026-11-29-1230-dsa",
+      "date": "2026-11-29",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 46,
+      "caption": "People are pissed about Shrek 5\u2019s new look\n\nA new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks.\n\nSource: The Verge (theverge.com) \u00b7 29 Nov 2026\nRead the full story: https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17899940514522936",
+      "status": "publishing",
+      "attempted_at": "2026-11-29T12:32:19.028063+05:30",
+      "news_url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look"
     }
   }
 }
