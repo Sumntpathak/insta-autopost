@@ -4958,6 +4958,19 @@
       "news_url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
       "media_id": "18151444867572266",
       "published_at": "2026-11-30T00:03:55.066554+05:30"
+    },
+    "CAL-2026-11-29-2300-automation": {
+      "id": "CAL-2026-11-29-2300-automation",
+      "date": "2026-11-30",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 52,
+      "caption": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money\n\nBuying a new gaming laptop is tricky right now.\n\nSource: The Verge (theverge.com) \u00b7 30 Nov 2026\nRead the full story: https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17900053137522936",
+      "status": "publishing",
+      "attempted_at": "2026-11-30T01:07:46.952425+05:30",
+      "news_url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer"
     }
   }
 }
