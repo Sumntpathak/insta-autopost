@@ -4897,9 +4897,11 @@
       "episode": 48,
       "caption": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken\n\nAndroid Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it.\n\nSource: The Verge (theverge.com) \u00b7 29 Nov 2026\nRead the full story: https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17899966830522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-11-29T15:33:19.726968+05:30",
-      "news_url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+      "news_url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "media_id": "18121458878100510",
+      "published_at": "2026-11-29T15:33:45.872372+05:30"
     }
   }
 }
