@@ -4872,6 +4872,19 @@
       "news_url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
       "media_id": "18003006522031657",
       "published_at": "2026-11-29T12:32:49.266532+05:30"
+    },
+    "CAL-2026-11-29-1400-automation": {
+      "id": "CAL-2026-11-29-1400-automation",
+      "date": "2026-11-29",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 47,
+      "caption": "Birdbuddy\u2019s latest smart feeders are still at their low Black Friday prices\n\nIf you\u2019ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy\u2019s entire lineup of smart feeders is discounted for Black\u2026\n\nSource: The Verge (theverge.com) \u00b7 29 Nov 2026\nRead the full story: https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17899955427522936",
+      "status": "publishing",
+      "attempted_at": "2026-11-29T14:03:00.928316+05:30",
+      "news_url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale"
     }
   }
 }
