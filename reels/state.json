@@ -4932,6 +4932,15 @@
       "news_url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
       "media_id": "18141690434480592",
       "published_at": "2026-11-29T18:34:06.433540+05:30"
+    },
+    "ASIA-20261129": {
+      "id": "ASIA-20261129",
+      "date": "2026-11-29",
+      "scene": "technology-brief",
+      "caption": "Asia in Seven Headlines | 29 November 2026\n\nWork, public policy and regional developments across seven newspapers.\n\nTimes are local to each publisher. AI editorial illustrations.\n\nSources\nhttps://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-workers-russian-army/\nhttps://www.koreaherald.com/article/10952774\nhttps://www.scmp.com/business/article/3376109/why-did-latest-ura-project-tender-come-least-22-below-market-valuation\nhttps://www.straitstimes.com/singapore/environment/el-nino-unlikely-to-compromise-singapores-year-end-winter-of-cooler-weather-experts\nhttps://indianexpress.com/article/political-pulse/mk-stalin-dmk-delimitation-bill-sonia-rahul-gandhi-india-bloc-chennai-10983674/\nhttps://www.thejakartapost.com/indonesia/2026/11/29/bali-immigration-blocks-12-papuan-activists-bound-for-vanuatu\nhttps://www.dawn.com/news/2047899/pia-plans-to-place-largest-single-aircraft-order-in-pakistans-history-ceo",
+      "status": "publishing",
+      "container_id": "17900008368522936",
+      "attempted_at": "2026-11-29T19:59:14.207083+05:30"
     }
   }
 }
