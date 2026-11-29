@@ -4842,6 +4842,19 @@
       "news_url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
       "media_id": "18378044227246229",
       "published_at": "2026-11-29T09:32:59.886319+05:30"
+    },
+    "CAL-2026-11-29-1100-news": {
+      "id": "CAL-2026-11-29-1100-news",
+      "date": "2026-11-29",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 45,
+      "caption": "A tech girlie\u2019s Black Friday guide to fabulous nails\n\nYou may have noticed some chic press-on nails in The Verge\u2019s product photography over the last few years.\n\nSource: The Verge (theverge.com) \u00b7 29 Nov 2026\nRead the full story: https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17899920330522936",
+      "status": "publishing",
+      "attempted_at": "2026-11-29T11:02:47.168804+05:30",
+      "news_url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday"
     }
   }
 }
