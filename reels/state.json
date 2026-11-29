@@ -4797,6 +4797,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
       "media_id": "17916537012576423",
       "published_at": "2026-11-29T01:08:48.774608+05:30"
+    },
+    "CAL-2026-11-29-0630-news": {
+      "id": "CAL-2026-11-29-0630-news",
+      "date": "2026-11-29",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 42,
+      "caption": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price\n\nKindles are getting costlier faster than they're getting better.\n\nSource: Ars Technica (arstechnica.com) \u00b7 28 Nov 2026\nRead the full story: https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17899882953522936",
+      "status": "publishing",
+      "attempted_at": "2026-11-29T06:33:15.197013+05:30",
+      "news_url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
     }
   }
 }
