@@ -5108,6 +5108,19 @@
       "news_url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
       "media_id": "18161030722580295",
       "published_at": "2026-11-30T18:33:40.563351+05:30"
+    },
+    "CAL-2026-11-30-2000-news": {
+      "id": "CAL-2026-11-30-2000-news",
+      "date": "2026-11-30",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 62,
+      "caption": "The Project Hail Mary Lego set is $30 off and I can\u2019t wait to build it with my son\n\nEvery Cyber Monday, I\u2019m on the lookout for Lego set deals.\n\nSource: The Verge (theverge.com) \u00b7 30 Nov 2026\nRead the full story: https://www.theverge.com/gadgets/1045985/project-hail-mary-lego-set-cyber-monday-deal-sale\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17900201295522936",
+      "status": "publishing",
+      "attempted_at": "2026-11-30T20:03:18.986401+05:30",
+      "news_url": "https://www.theverge.com/gadgets/1045985/project-hail-mary-lego-set-cyber-monday-deal-sale"
     }
   }
 }
