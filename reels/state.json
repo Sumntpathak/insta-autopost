@@ -5129,9 +5129,11 @@
       "date": "2026-11-30",
       "scene": "technology-brief",
       "caption": "Asia in Seven Headlines | 30 November 2026\n\nPublic policy, education and regional developments across seven newspapers.\n\nTimes are local to each publisher. AI editorial illustrations.\n\nSources\nhttps://www.japantimes.co.jp/news/2026/11/30/japan/artificial-snow-nagano-el-nino/\nhttps://www.koreaherald.com/article/10954028\nhttps://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools\nhttps://www.straitstimes.com/business/us-claims-of-singapores-excess-capacity-are-misguided-and-wrong-pm-wong\nhttps://indianexpress.com/article/political-pulse/rahul-gandhi-priyanka-gandhi-meet-supriya-sule-delimitation-ncp-sp-10985224/\nhttps://www.thejakartapost.com/indonesia/2026/11/30/prabowo-alleges-former-police-chief-tried-to-kill-him\nhttps://www.dawn.com/news/2048124/dangerous-game-bilawal-warns-federal-ministers-on-consequences-of-talking-about-divisions",
-      "status": "publishing",
+      "status": "published",
       "container_id": "17900202030522936",
-      "attempted_at": "2026-11-30T20:05:19.884042+05:30"
+      "attempted_at": "2026-11-30T20:05:19.884042+05:30",
+      "media_id": "18186299557433230",
+      "published_at": "2026-11-30T20:05:26.624771+05:30"
     }
   }
 }
