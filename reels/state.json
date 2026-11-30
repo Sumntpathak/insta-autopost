@@ -5144,9 +5144,11 @@
       "episode": 63,
       "caption": "Hubble Studies Galaxy Similar to Milky Way\n\nA brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026.\n\nSource: NASA (nasa.gov) \u00b7 30 Nov 2026\nRead the full story: https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17900241441522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-01T00:08:15.385989+05:30",
-      "news_url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+      "news_url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "media_id": "18156543373509149",
+      "published_at": "2026-12-01T00:08:51.714206+05:30"
     }
   }
 }
