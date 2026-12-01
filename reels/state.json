@@ -5305,9 +5305,11 @@
       "date": "2026-12-01",
       "scene": "technology-brief",
       "caption": "Asia in Seven Headlines | 1 December 2026\n\nCulture, public policy and regional developments across seven newspapers.\n\nTimes are local to each publisher. AI editorial illustrations.\n\nSources\nhttps://www.japantimes.co.jp/news/2026/12/01/japan/calligraphy-unesco/\nhttps://www.koreaherald.com/article/10955540\nhttps://www.scmp.com/news/hong-kong/law-and-crime/article/3376394/interpol-passes-silver-notice-allowing-criminal-assets-be-traced-across-borders\nhttps://www.straitstimes.com/world/united-states/us-sees-singapore-as-setting-the-standard-for-ai-data-centres-says-top-us-official-jacob-helberg\nhttps://indianexpress.com/article/political-pulse/rahul-gandhi-supriya-sule-threat-claim-denial-10986835/\nhttps://www.thejakartapost.com/indonesia/2026/12/01/government-says-treason-threats-will-be-wiped-out-strips-ex-police-chief-of-rank\nhttps://www.dawn.com/news/2048306/pakistan-russia-explore-avenues-to-strengthen-defence-military-to-military-cooperation-ispr",
-      "status": "publishing",
+      "status": "published",
       "container_id": "17900382258522936",
-      "attempted_at": "2026-12-01T19:14:13.688761+05:30"
+      "attempted_at": "2026-12-01T19:14:13.688761+05:30",
+      "media_id": "18082062437758659",
+      "published_at": "2026-12-01T19:14:20.090677+05:30"
     }
   }
 }
