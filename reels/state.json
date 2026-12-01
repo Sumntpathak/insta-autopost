@@ -5279,9 +5279,11 @@
       "episode": 72,
       "caption": "Is this working?\n\nEvery workplace is sort of a cult.\n\nSource: The Verge (theverge.com) \u00b7 01 Dec 2026\nRead the full story: https://www.theverge.com/cs/features/1038425/human-resources-conference-hr\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17900362854522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-01T17:05:52.650449+05:30",
-      "news_url": "https://www.theverge.com/cs/features/1038425/human-resources-conference-hr"
+      "news_url": "https://www.theverge.com/cs/features/1038425/human-resources-conference-hr",
+      "media_id": "17917613022556797",
+      "published_at": "2026-12-01T17:06:28.497835+05:30"
     }
   }
 }
