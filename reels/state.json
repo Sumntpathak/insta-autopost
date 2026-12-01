@@ -5294,9 +5294,11 @@
       "episode": 73,
       "caption": "Canada warns some public websites may go offline after AI cyber threats\n\nOttawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.\n\nSource: BBC News (bbc.co.uk) \u00b7 01 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17900376117522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-01T18:33:00.596469+05:30",
-      "news_url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
+      "news_url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "media_id": "17970760101231439",
+      "published_at": "2026-12-01T18:33:36.262686+05:30"
     }
   }
 }
