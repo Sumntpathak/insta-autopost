@@ -5310,6 +5310,19 @@
       "attempted_at": "2026-12-01T19:14:13.688761+05:30",
       "media_id": "18082062437758659",
       "published_at": "2026-12-01T19:14:20.090677+05:30"
+    },
+    "CAL-2026-12-01-2130-dsa": {
+      "id": "CAL-2026-12-01-2130-dsa",
+      "date": "2026-12-02",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 74,
+      "caption": "Behold, the trailer for Amazon MGM's live-action Voltron\n\n\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"\n\nSource: Ars Technica (arstechnica.com) \u00b7 01 Dec 2026\nRead the full story: https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17900431761522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-02T00:03:22.720033+05:30",
+      "news_url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/"
     }
   }
 }
