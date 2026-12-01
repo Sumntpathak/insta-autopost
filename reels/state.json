@@ -5239,6 +5239,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
       "media_id": "17906259981538159",
       "published_at": "2026-12-01T12:33:57.350984+05:30"
+    },
+    "CAL-2026-12-01-1400-automation": {
+      "id": "CAL-2026-12-01-1400-automation",
+      "date": "2026-12-01",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 70,
+      "caption": "February's Steam Next Fest is canceled as Valve is swamped by AI slop\n\nPlatform review process can't keep up with \"the recent substantial increase in games.\"\n\nSource: Ars Technica (arstechnica.com) \u00b7 01 Dec 2026\nRead the full story: https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17900335389522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-01T14:03:12.426056+05:30",
+      "news_url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
     }
   }
 }
