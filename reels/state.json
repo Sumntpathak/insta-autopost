@@ -5269,6 +5269,19 @@
       "news_url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
       "media_id": "17917827837474591",
       "published_at": "2026-12-01T15:34:37.518161+05:30"
+    },
+    "CAL-2026-12-01-1700-dsa": {
+      "id": "CAL-2026-12-01-1700-dsa",
+      "date": "2026-12-01",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 72,
+      "caption": "Is this working?\n\nEvery workplace is sort of a cult.\n\nSource: The Verge (theverge.com) \u00b7 01 Dec 2026\nRead the full story: https://www.theverge.com/cs/features/1038425/human-resources-conference-hr\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17900362854522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-01T17:05:52.650449+05:30",
+      "news_url": "https://www.theverge.com/cs/features/1038425/human-resources-conference-hr"
     }
   }
 }
