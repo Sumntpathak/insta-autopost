@@ -5425,9 +5425,11 @@
       "episode": 81,
       "caption": "Institute unsure AI-assisted mathematician can claim $1m prize\n\nLevent Alp\u00f6ge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.\n\nSource: BBC News (bbc.co.uk) \u00b7 02 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17900526558522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-02T14:03:12.894772+05:30",
-      "news_url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss"
+      "news_url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+      "media_id": "18113611766287863",
+      "published_at": "2026-12-02T14:03:48.407997+05:30"
     }
   }
 }
