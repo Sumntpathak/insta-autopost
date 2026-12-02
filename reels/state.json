@@ -5516,6 +5516,19 @@
       "news_url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
       "media_id": "18611407426067984",
       "published_at": "2026-12-03T00:04:04.119583+05:30"
+    },
+    "CAL-2026-12-02-2300-automation": {
+      "id": "CAL-2026-12-02-2300-automation",
+      "date": "2026-12-03",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 87,
+      "caption": "Approach Above Africa\n\nIn this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the\u2026\n\nSource: NASA (nasa.gov) \u00b7 02 Dec 2026\nRead the full story: https://www.nasa.gov/image-article/approach-above-africa/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17900628030522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-03T01:09:26.076715+05:30",
+      "news_url": "https://www.nasa.gov/image-article/approach-above-africa/"
     }
   }
 }
