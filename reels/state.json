@@ -5445,6 +5445,19 @@
       "news_url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
       "media_id": "18093625949268186",
       "published_at": "2026-12-02T15:33:47.184812+05:30"
+    },
+    "CAL-2026-12-02-1700-dsa": {
+      "id": "CAL-2026-12-02-1700-dsa",
+      "date": "2026-12-02",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 83,
+      "caption": "Shades of Autumn and Winter in Japan\n\nEarly-season snowfall topped mountains whose slopes were still tinged with fall color.\n\nSource: NASA (science.nasa.gov) \u00b7 02 Dec 2026\nRead the full story: https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17900550348522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-02T17:03:13.677363+05:30",
+      "news_url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/"
     }
   }
 }
