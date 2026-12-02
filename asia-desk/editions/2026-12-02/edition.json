@@ -1,0 +1,183 @@
+{
+  "id": "ASIA-20261202",
+  "date": "2026-12-02",
+  "edition": "Wednesday, 2 December 2026",
+  "cutoff": "2 DEC · 20:00 IST",
+  "window_start": "2026-12-01T20:00:00+05:30",
+  "window_end": "2026-12-02T20:00:00+05:30",
+  "release_tag": "asia-desk-2026-12-02",
+  "stories": [
+    {
+      "desk": "JAPAN",
+      "source": "The Japan Times / Jiji",
+      "label": "ENERGY LAW",
+      "headline": "Japan enacts oil-route diversification law",
+      "deck": "Subsidies will help cover extra transport costs for crude sourced through alternative routes.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crude-oil-diversification-law/",
+      "time": "2 Dec · Date only · JST",
+      "published": "2026-12-02",
+      "updated": null,
+      "timezone": "Asia/Tokyo",
+      "precision": "date",
+      "listing": "https://www.japantimes.co.jp/latest-news/1/",
+      "position": 2,
+      "verified": true,
+      "published_precision": "date",
+      "updated_precision": "not_exposed",
+      "verification_note": "Original publisher URL and prominent listing checked. Missing separate timestamps remain null; local time zone and precision preserved. Direct access restricted; indexed original publisher article used. Date-only Wednesday publication. Wednesday parliamentary enactment is the current development."
+    },
+    {
+      "desk": "SOUTH KOREA",
+      "source": "The Korea Herald",
+      "label": "SUMMIT ANALYSIS",
+      "headline": "Xi-Kim summit reinforces political ties",
+      "deck": "The Herald’s Wednesday analysis finds mutual support for long-term party rule alongside unresolved strategic differences. It distinguishes closer political ties from agreement on nuclear issues.",
+      "url": "https://www.koreaherald.com/article/10956900",
+      "time": "2 Dec · 18:05 KST · Updated",
+      "published": "2026-12-02T15:10:29+09:00",
+      "updated": "2026-12-02T18:05:16+09:00",
+      "timezone": "Asia/Seoul",
+      "precision": "second",
+      "listing": "https://www.koreaherald.com/",
+      "position": 2,
+      "verified": true,
+      "published_precision": "second",
+      "updated_precision": "second",
+      "verification_note": "Original publisher URL and prominent listing checked. Missing separate timestamps remain null; local time zone and precision preserved. Fresh Wednesday analysis of Tuesday summit; analytical interpretation attributed to the Herald. No nuclear agreement asserted."
+    },
+    {
+      "desk": "HONG KONG",
+      "source": "South China Morning Post",
+      "label": "ROBBERY INVESTIGATION",
+      "headline": "Two arrested after Hung Hom watch robbery",
+      "deck": "Police arrested two men over the reported theft of 221 watches worth HK$12 million. At least two others remain wanted; the watches had not been recovered.",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376513/hong-kong-police-arrest-2-men-over-hk12m-rolex-robbery-knifepoint",
+      "time": "2 Dec · 16:23 HKT · Updated",
+      "published": "2026-12-02T11:39:00+08:00",
+      "updated": "2026-12-02T16:23:00+08:00",
+      "timezone": "Asia/Hong_Kong",
+      "precision": "minute",
+      "listing": "https://www.scmp.com/news/hong-kong?module=oneline_menu_section_int&pgtype=homepage",
+      "position": 1,
+      "verified": true,
+      "published_precision": "minute",
+      "updated_precision": "minute",
+      "verification_note": "Original publisher URL and prominent listing checked. Missing separate timestamps remain null; local time zone and precision preserved. Direct access restricted; indexed original publisher article used. Wednesday arrests are the fresh development. Counts and recovery status reflect this article version; arrest is not conviction."
+    },
+    {
+      "desk": "SINGAPORE",
+      "source": "The Straits Times",
+      "label": "RAIL BORDER PLAN",
+      "headline": "RTS travellers will clear both borders before boarding",
+      "deck": "Woodlands North will combine checks for northbound passengers.",
+      "url": "https://www.straitstimes.com/singapore/transport/travellers-can-clear-singapore-malaysia-immigration-at-woodlands-north-before-taking-rts-link-to-jb",
+      "time": "2 Dec · 21:49 SGT · Updated",
+      "published": "2026-12-02T17:00:00+08:00",
+      "updated": "2026-12-02T21:49:00+08:00",
+      "timezone": "Asia/Singapore",
+      "precision": "minute",
+      "listing": "https://www.straitstimes.com/global",
+      "position": 1,
+      "verified": true,
+      "published_precision": "minute",
+      "updated_precision": "minute",
+      "verification_note": "Original publisher URL and prominent listing checked. Missing separate timestamps remain null; local time zone and precision preserved. Wednesday LTA statement describes future operating arrangements. Slide does not imply that passenger service is already running."
+    },
+    {
+      "desk": "INDIA",
+      "source": "The Indian Express",
+      "label": "PARLIAMENT",
+      "headline": "Modi addresses Rajya Sabha on delimitation",
+      "deck": "In Wednesday’s speech, the prime minister urged support for women’s reservation and criticised Congress over April’s failed vote. These are his arguments, not a fresh voting result.",
+      "url": "https://indianexpress.com/article/india/pm-modi-rajya-sabha-speech-delimitation-debate-womens-reservation-bill-congress-10988665/",
+      "time": "2 Dec · 19:20 IST · Article time",
+      "published": null,
+      "updated": null,
+      "display_timestamp": "2026-12-02T19:20:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "precision": "minute",
+      "listing": "https://indianexpress.com/",
+      "position": 2,
+      "verified": true,
+      "published_precision": "not_exposed",
+      "updated_precision": "not_exposed",
+      "verification_note": "Original publisher URL and prominent listing checked. Missing separate timestamps remain null; local time zone and precision preserved. Header displays Dec 2 19:20 IST without explicit Published or Updated label. Kept as display_timestamp; separate published/updated fields null. Fresh Wednesday speech independently establishes current relevance. No parliamentary voting result inferred."
+    },
+    {
+      "desk": "INDONESIA",
+      "source": "The Jakarta Post",
+      "label": "ACEH AGREEMENT",
+      "headline": "Government permits Aceh flag display with conditions",
+      "deck": "A minister’s Wednesday statement says the crescent-and-star flag may fly below Indonesia’s national flag during the GAM anniversary. The report describes an agreement reached Tuesday night.",
+      "url": "https://www.thejakartapost.com/indonesia/2026/12/02/govt-allows-separatist-flag-for-gam-anniversary-in-aceh",
+      "time": "2 Dec · 12:06 WIB · Published",
+      "published": "2026-12-02T12:06:03+07:00",
+      "updated": null,
+      "timezone": "Asia/Jakarta",
+      "precision": "second",
+      "listing": "https://www.thejakartapost.com/indonesia/",
+      "position": 1,
+      "verified": true,
+      "published_precision": "second",
+      "updated_precision": "not_exposed",
+      "verification_note": "Original publisher URL and prominent listing checked. Missing separate timestamps remain null; local time zone and precision preserved. Direct access restricted; indexed original publisher article used. Wednesday statement follows Tuesday-night agreement. Article inconsistently says Thursday and Dec 4, which fall on different days in 2026. That anniversary day/date is omitted from the slide. Display conditions are clearly attributed."
+    },
+    {
+      "desk": "PAKISTAN",
+      "source": "Dawn",
+      "label": "INDUSTRIAL TALKS",
+      "headline": "Shehbaz describes talks on modern steel plant",
+      "deck": "He says technical and financial discussions with Russia are under way.",
+      "url": "https://www.dawn.com/news/2048512/in-moscow-to-negotiate-modern-plant-for-pakistan-steel-mills-site-pm-shehbaz-tells-businessmen",
+      "time": "2 Dec · 18:28 PKT · Updated",
+      "published": "2026-12-02",
+      "updated": "2026-12-02T18:28:00+05:00",
+      "timezone": "Asia/Karachi",
+      "precision": "minute",
+      "listing": "https://www.dawn.com/",
+      "position": 1,
+      "verified": true,
+      "published_precision": "date",
+      "updated_precision": "minute",
+      "verification_note": "Original publisher URL and prominent listing checked. Missing separate timestamps remain null; local time zone and precision preserved. Date-only publication; explicit article update. Wednesday business-forum remarks are the new development. Negotiations do not imply a completed deal or operational plant."
+    }
+  ],
+  "selection_note": "Up to first three prominent stories per source reviewed. One distinct event per source; no shared event/wire duplicate selected. Timestamp freshness checked within preceding 24 hours; date-only and unlabeled article timestamps retained accurately. Analysis, criminal investigations, future plans and talks remain distinguished.",
+  "reviewed_candidates": {
+    "The Japan Times": [
+      "Remote device access law",
+      "Oil-route law",
+      "Sumo tickets"
+    ],
+    "The Korea Herald": [
+      "Yoon legal cases",
+      "Xi-Kim analysis",
+      "Public safety feature"
+    ],
+    "South China Morning Post": [
+      "Watch robbery arrests",
+      "Dark-web breach data",
+      "Commercial property investment"
+    ],
+    "The Straits Times": [
+      "RTS border arrangement",
+      "Nvidia cooperation",
+      "Vietnam visit"
+    ],
+    "The Indian Express": [
+      "Delimitation live debate",
+      "Modi speech",
+      "Election commissioner analysis"
+    ],
+    "The Jakarta Post": [
+      "Aceh flag agreement",
+      "Minister evidence claim",
+      "Anniversary rally"
+    ],
+    "Dawn": [
+      "Steel talks",
+      "Iran live coverage",
+      "Insurance summit"
+    ]
+  }
+}
