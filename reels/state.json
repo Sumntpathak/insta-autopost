@@ -5395,9 +5395,11 @@
       "episode": 79,
       "caption": "NASA Launches Foundation Model to Support Medical Research\n\nScientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health\u2026\n\nSource: NASA (science.nasa.gov) \u00b7 02 Dec 2026\nRead the full story: https://science.nasa.gov/science-research/biological-foundation-model-open-source/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17900507124522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-02T11:02:48.601871+05:30",
-      "news_url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/"
+      "news_url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "media_id": "17896570014685313",
+      "published_at": "2026-12-02T11:03:23.964204+05:30"
     }
   }
 }
