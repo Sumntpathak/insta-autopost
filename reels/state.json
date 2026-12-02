@@ -5490,6 +5490,15 @@
       "news_url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
       "media_id": "18124925240592701",
       "published_at": "2026-12-02T20:04:04.263231+05:30"
+    },
+    "ASIA-20261202": {
+      "id": "ASIA-20261202",
+      "date": "2026-12-02",
+      "scene": "technology-brief",
+      "caption": "Asia in Seven Headlines | 2 December 2026\n\nTransport, public policy and regional developments across seven newspapers.\n\nTimes are local to each publisher. AI editorial illustrations.\n\nSources\nhttps://www.japantimes.co.jp/news/2026/12/02/japan/crude-oil-diversification-law/\nhttps://www.koreaherald.com/article/10956900\nhttps://www.scmp.com/news/hong-kong/law-and-crime/article/3376513/hong-kong-police-arrest-2-men-over-hk12m-rolex-robbery-knifepoint\nhttps://www.straitstimes.com/singapore/transport/travellers-can-clear-singapore-malaysia-immigration-at-woodlands-north-before-taking-rts-link-to-jb\nhttps://indianexpress.com/article/india/pm-modi-rajya-sabha-speech-delimitation-debate-womens-reservation-bill-congress-10988665/\nhttps://www.thejakartapost.com/indonesia/2026/12/02/govt-allows-separatist-flag-for-gam-anniversary-in-aceh\nhttps://www.dawn.com/news/2048512/in-moscow-to-negotiate-modern-plant-for-pakistan-steel-mills-site-pm-shehbaz-tells-businessmen",
+      "status": "publishing",
+      "container_id": "17900585661522936",
+      "attempted_at": "2026-12-02T20:05:18.380027+05:30"
     }
   }
 }
