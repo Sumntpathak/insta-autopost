@@ -5541,9 +5541,11 @@
       "episode": 88,
       "caption": "GameStop is auctioning off the \u2018Game Informer Vault\u2019\n\nGameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer\u2026\n\nSource: The Verge (theverge.com) \u00b7 03 Dec 2026\nRead the full story: https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17900658234522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-03T06:32:49.878480+05:30",
-      "news_url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction"
+      "news_url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "media_id": "18136660730308081",
+      "published_at": "2026-12-03T06:33:46.511965+05:30"
     }
   }
 }
