@@ -5606,6 +5606,19 @@
       "news_url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
       "media_id": "18027353864707966",
       "published_at": "2026-12-03T12:52:11.463767+05:30"
+    },
+    "CAL-2026-12-03-1400-automation": {
+      "id": "CAL-2026-12-03-1400-automation",
+      "date": "2026-12-03",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 93,
+      "caption": "Tech companies issue urgent call for advanced security over AI threat\n\nOpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.\n\nSource: BBC News (bbc.co.uk) \u00b7 03 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17900712657522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-03T14:03:49.134072+05:30",
+      "news_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
     }
   }
 }
