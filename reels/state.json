@@ -5651,6 +5651,19 @@
       "news_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
       "media_id": "17918862795556511",
       "published_at": "2026-12-03T17:05:12.487298+05:30"
+    },
+    "CAL-2026-12-03-1830-automation": {
+      "id": "CAL-2026-12-03-1830-automation",
+      "date": "2026-12-03",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 96,
+      "caption": "2026 showed that Windows cannot be Xbox\n\nOne year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally\u2026\n\nSource: The Verge (theverge.com) \u00b7 03 Dec 2026\nRead the full story: https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17900751873522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-03T18:33:23.164453+05:30",
+      "news_url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally"
     }
   }
 }
