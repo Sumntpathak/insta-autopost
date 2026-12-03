@@ -5621,6 +5621,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
       "media_id": "17915866413570286",
       "published_at": "2026-12-03T14:04:25.242685+05:30"
+    },
+    "CAL-2026-12-03-1530-news": {
+      "id": "CAL-2026-12-03-1530-news",
+      "date": "2026-12-03",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 94,
+      "caption": "Our 24 favorite Michael Caine performances\n\nThe beloved actor and two-time Oscar winner died at the age of 93.\n\nSource: Ars Technica (arstechnica.com) \u00b7 03 Dec 2026\nRead the full story: https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17900722992522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-03T15:33:12.482792+05:30",
+      "news_url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/"
     }
   }
 }
