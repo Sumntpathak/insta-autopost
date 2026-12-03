@@ -5676,9 +5676,11 @@
       "episode": 97,
       "caption": "Cyber security and quantum warning - how worried should we be?\n\nThe US government warns firms should upgrade their cyber-security in response to advances in technology.\n\nSource: BBC News (bbc.co.uk) \u00b7 03 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17900765739522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-03T20:03:00.681540+05:30",
-      "news_url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss"
+      "news_url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+      "media_id": "17972239119198822",
+      "published_at": "2026-12-03T20:03:30.415487+05:30"
     }
   }
 }
