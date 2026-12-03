@@ -5546,6 +5546,19 @@
       "news_url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
       "media_id": "18136660730308081",
       "published_at": "2026-12-03T06:33:46.511965+05:30"
+    },
+    "CAL-2026-12-03-0800-dsa": {
+      "id": "CAL-2026-12-03-0800-dsa",
+      "date": "2026-12-03",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 89,
+      "caption": "What we've learned and what we still don't know as Jensen Huang appears for public hearing\n\nThe Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.\n\nSource: BBC News (bbc.co.uk) \u00b7 03 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17900670384522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-03T08:02:41.538426+05:30",
+      "news_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
     }
   }
 }
