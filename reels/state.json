@@ -5681,6 +5681,15 @@
       "news_url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
       "media_id": "17972239119198822",
       "published_at": "2026-12-03T20:03:30.415487+05:30"
+    },
+    "ASIA-20261203": {
+      "id": "ASIA-20261203",
+      "date": "2026-12-03",
+      "scene": "technology-brief",
+      "caption": "Asia in Seven Headlines | 3 December 2026\n\nIndustry, public policy and regional developments across seven newspapers.\n\nTimes are local to each publisher. AI editorial illustrations.\n\nSources\nhttps://www.japantimes.co.jp/news/2026/12/03/japan/patrols-east-china-sea/\nhttps://www.koreaherald.com/article/10958313\nhttps://www.scmp.com/news/hong-kong/education/article/3376622/most-students-witnessed-cyberbullying-study-finds-ai-having-huge-effect\nhttps://www.straitstimes.com/singapore/politics/singapore-vietnam-cooperation-on-industrial-parks-a-win-win-partnership-pm-wong\nhttps://indianexpress.com/article/india/rajya-sabha-clears-womens-reservation-delimitation-bills-50-percent-more-mps-mlas-10989937/\nhttps://www.thejakartapost.com/indonesia/2026/12/03/death-toll-from-papua-riots-rises-to-10\nhttps://www.dawn.com/news/2048782/saudi-arabias-highest-military-award-conferred-on-naval-chief-ispr",
+      "status": "publishing",
+      "container_id": "17900766828522936",
+      "attempted_at": "2026-12-03T20:07:34.304265+05:30"
     }
   }
 }
