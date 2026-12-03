@@ -5571,9 +5571,11 @@
       "episode": 90,
       "caption": "Here's what we know about China's recent test of a space weapon\n\nThe test unfolded several hundred miles above Earth in late October.\n\nSource: Ars Technica (arstechnica.com) \u00b7 03 Dec 2026\nRead the full story: https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17900681433522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-03T09:33:32.433001+05:30",
-      "news_url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+      "news_url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "media_id": "18046951703839552",
+      "published_at": "2026-12-03T09:34:09.026587+05:30"
     }
   }
 }
