@@ -1,0 +1,183 @@
+{
+  "id": "ASIA-20261204",
+  "date": "2026-12-04",
+  "edition": "Friday, 4 December 2026",
+  "cutoff": "4 DEC · 19:12 IST",
+  "window_start": "2026-12-03T19:12:00+05:30",
+  "window_end": "2026-12-04T19:12:00+05:30",
+  "release_tag": "asia-desk-2026-12-04",
+  "stories": [
+    {
+      "desk": "JAPAN",
+      "source": "The Japan Times / Jiji",
+      "label": "FAMILY LAW",
+      "headline": "Kobe court recognises overseas same-sex marriage",
+      "deck": "Friday’s report covers Tuesday’s order to register the couple’s French marriage.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/same-sex-marriage-abroad/",
+      "time": "4 Dec · Date only · JST",
+      "published": "2026-12-04",
+      "updated": null,
+      "timezone": "Asia/Tokyo",
+      "precision": "date",
+      "listing": "https://www.japantimes.co.jp/latest-news/1/",
+      "position": 3,
+      "verification_note": "Indexed original publisher report; direct access restricted. Publication date only, no clock or update exposed. New Friday reporting about a Tuesday case-specific ruling; do not imply a Friday ruling or general nationwide marriage law change.",
+      "verified": true,
+      "published_precision": "date",
+      "updated_precision": "not_exposed"
+    },
+    {
+      "desk": "SOUTH KOREA",
+      "source": "The Korea Herald",
+      "label": "JUDICIAL INDEPENDENCE",
+      "headline": "Chief judges oppose top judge’s impeachment push",
+      "deck": "A joint statement adopted Friday by 46 court chiefs calls the effort unjustified. Their objections concern judicial independence; impeachment remains a political proposal.",
+      "url": "https://www.koreaherald.com/article/10959792",
+      "time": "4 Dec · 19:56 KST · Published",
+      "published": "2026-12-04T19:56:58+09:00",
+      "updated": null,
+      "timezone": "Asia/Seoul",
+      "precision": "second",
+      "listing": "https://www.koreaherald.com/",
+      "position": 1,
+      "verification_note": "Original article and home checked. Friday National Conference of Chief Judges statement. No separate update exposed. Objections attributed; does not assert impeachment completed.",
+      "verified": true,
+      "published_precision": "second",
+      "updated_precision": "not_exposed"
+    },
+    {
+      "desk": "HONG KONG",
+      "source": "South China Morning Post",
+      "label": "SECURITY STATEMENT",
+      "headline": "Security Bureau issues vigilance call",
+      "deck": "A Thursday-night statement alleges overseas fugitives are exploiting disaster-related grievances. These are the bureau’s claims; the report does not establish them as proven facts.",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376780/hong-kong-warns-absconders-using-disaster-stir-chaos",
+      "time": "4 Dec · 00:37 HKT · Published",
+      "published": "2026-12-04T00:37:00+08:00",
+      "updated": null,
+      "timezone": "Asia/Hong_Kong",
+      "precision": "minute",
+      "listing": "https://www.scmp.com/news/hong-kong?module=latest&pgtype=homepage",
+      "position": 1,
+      "verification_note": "Direct access restricted; indexed original SCMP listing and article checked. Thursday-night bureau statement published early Friday, within 24h. No update exposed. Allegations attributed, no independent finding inferred. Indexed listing can lag live ordering.",
+      "verified": true,
+      "published_precision": "minute",
+      "updated_precision": "not_exposed"
+    },
+    {
+      "desk": "SINGAPORE",
+      "source": "The Straits Times",
+      "label": "CROSS-BORDER POWER",
+      "headline": "Singapore questions proposed power price",
+      "deck": "METI says Indonesian imports at 27 US cents per kWh are unlikely.",
+      "url": "https://www.straitstimes.com/asia/se-asia/singapore-unlikely-to-import-electricity-from-indonesia-at-proposed-price-of-27-us-centskwh-meti",
+      "time": "4 Dec · 20:23 SGT · Updated",
+      "published": "2026-12-04T20:22:00+08:00",
+      "updated": "2026-12-04T20:23:00+08:00",
+      "timezone": "Asia/Singapore",
+      "precision": "minute",
+      "listing": "https://www.straitstimes.com/global",
+      "position": 2,
+      "verification_note": "Original article and global home checked. Friday ministry response to newspaper queries. Price is proposed, not an agreed tariff or complete cancellation of cross-border plans. Article body used, not AI summary.",
+      "verified": true,
+      "published_precision": "minute",
+      "updated_precision": "minute"
+    },
+    {
+      "desk": "INDIA",
+      "source": "The Indian Express",
+      "label": "OPPOSITION POLITICS",
+      "headline": "Venugopal says alliance must decide its future",
+      "deck": "In a Friday interview, the Congress leader says ties with RJD and NCP(SP) require a collective INDIA bloc decision after the delimitation vote. His allegations remain attributed.",
+      "url": "https://indianexpress.com/article/political-pulse/kc-venugopal-india-bloc-rjd-ncp-sp-rahul-gandhi-remarks-10991706/",
+      "time": "4 Dec · 18:42 IST · Article time",
+      "published": "2026-12-04T17:15:00+05:30",
+      "updated": null,
+      "display_timestamp": "2026-12-04T18:42:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "precision": "minute",
+      "listing": "https://indianexpress.com/",
+      "position": 1,
+      "verification_note": "Original interview and home checked. First published explicitly 17:15 IST. Header's later 18:42 time has no explicit Updated label, retained separately as display_timestamp; updated null. Friday interview distinct from Thursday passage vote.",
+      "verified": true,
+      "published_precision": "minute",
+      "updated_precision": "not_exposed"
+    },
+    {
+      "desk": "INDONESIA",
+      "source": "The Jakarta Post / Reuters",
+      "label": "AI INFRASTRUCTURE",
+      "headline": "Chip curbs complicate data centre financing",
+      "deck": "Reuters’ Friday report says banks are scrutinising Asian borrowers and delaying some loan syndications over US licensing risks. Caution does not mean lenders have abandoned the sector.",
+      "url": "https://www.thejakartapost.com/business/2026/12/04/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-center-financing",
+      "time": "4 Dec · 16:17 WIB · Published",
+      "published": "2026-12-04T16:17:02+07:00",
+      "updated": null,
+      "timezone": "Asia/Jakarta",
+      "precision": "second",
+      "listing": "https://www.thejakartapost.com/latest",
+      "position": 2,
+      "verification_note": "Direct access restricted; indexed original publisher listing and Reuters article checked. Friday new reporting on loan scrutiny; underlying rules effective Nov 19 are not presented as enacted today. Separate update not exposed. No common event or wire-copy duplicate with other selections.",
+      "verified": true,
+      "published_precision": "second",
+      "updated_precision": "not_exposed"
+    },
+    {
+      "desk": "PAKISTAN",
+      "source": "Dawn",
+      "label": "REGIONAL DIPLOMACY",
+      "headline": "FO says Saudi deployment preserves dialogue role",
+      "deck": "Friday’s briefing says Pakistan’s facilitation work should continue.",
+      "url": "https://www.dawn.com/news/2048998/troop-deployment-in-saudi-arabia-not-expected-to-compromise-pakistans-role-as-facilitator-of-regional-dialogue-fo",
+      "time": "4 Dec · 15:31 PKT · Updated",
+      "published": "2026-12-04",
+      "updated": "2026-12-04T15:31:00+05:00",
+      "timezone": "Asia/Karachi",
+      "precision": "minute",
+      "listing": "https://www.dawn.com/",
+      "position": 1,
+      "verification_note": "Original article and home checked. Publication date only, explicit Updated 15:31 PKT; homepage labels clock Published, article label retained. Fresh Friday foreign office statement, not a guarantee or independent assessment; distinct from yesterday's naval award.",
+      "verified": true,
+      "published_precision": "date",
+      "updated_precision": "minute"
+    }
+  ],
+  "selection_note": "Up to first three prominent news stories on each recorded front page reviewed; opinion column excluded from news count. One distinct verified report per source, no shared-event/wire-copy duplicates. Fresh reporting within preceding 24 hours; earlier events are dated and attributed. Original indexed publisher copies used where direct access restricted, so live ordering can differ. Date-only publication, missing updates and unlabeled article clock preserved.",
+  "reviewed_candidates": {
+    "The Japan Times": [
+      "Russian facility incident",
+      "GPIF overseas office plan",
+      "Kobe marriage ruling report"
+    ],
+    "The Korea Herald": [
+      "Chief judges statement",
+      "Yoon appeal sentence",
+      "Taekwondo heritage plan"
+    ],
+    "South China Morning Post": [
+      "Security Bureau vigilance call",
+      "Community award winners",
+      "Child influenza death"
+    ],
+    "The Straits Times": [
+      "Papua analysis",
+      "Indonesia power-price response",
+      "Jetstar route withdrawal"
+    ],
+    "The Indian Express": [
+      "Venugopal interview",
+      "Court screening ultimatum",
+      "Tax residency rules"
+    ],
+    "The Jakarta Post": [
+      "ASEAN transition conference",
+      "AI financing scrutiny",
+      "Scholarship foundation"
+    ],
+    "Dawn": [
+      "Saudi deployment briefing",
+      "Tehran bilateral meeting",
+      "Iran live"
+    ]
+  }
+}
