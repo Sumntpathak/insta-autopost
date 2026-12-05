@@ -6003,6 +6003,19 @@
       "news_url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
       "media_id": "18135421216824423",
       "published_at": "2026-12-05T15:34:12.927292+05:30"
+    },
+    "CAL-2026-12-05-1700-dsa": {
+      "id": "CAL-2026-12-05-1700-dsa",
+      "date": "2026-12-05",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 118,
+      "caption": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt\n\nLA used 100+ people and 2 helicopters in search for man.\n\nSource: Ars Technica (arstechnica.com) \u00b7 05 Dec 2026\nRead the full story: https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901103728522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-05T17:03:32.274929+05:30",
+      "news_url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
     }
   }
 }
