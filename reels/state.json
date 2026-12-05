@@ -5973,6 +5973,19 @@
       "news_url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
       "media_id": "18291693616288997",
       "published_at": "2026-12-05T12:33:58.434395+05:30"
+    },
+    "CAL-2026-12-05-1400-automation": {
+      "id": "CAL-2026-12-05-1400-automation",
+      "date": "2026-12-05",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 116,
+      "caption": "TSMC breaks ground on fifth Arizona chipmaking plant\n\nTaiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report.\n\nSource: The Verge (theverge.com) \u00b7 05 Dec 2026\nRead the full story: https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901080325522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-05T14:03:10.162696+05:30",
+      "news_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
     }
   }
 }
