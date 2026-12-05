@@ -5928,6 +5928,19 @@
       "news_url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
       "media_id": "18117615019853889",
       "published_at": "2026-12-05T08:03:52.863858+05:30"
+    },
+    "CAL-2026-12-05-0930-automation": {
+      "id": "CAL-2026-12-05-0930-automation",
+      "date": "2026-12-05",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 113,
+      "caption": "Nvidia shares tumble and US markets slide on ongoing AI concerns\n\nSeveral key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.\n\nSource: BBC News (bbc.co.uk) \u00b7 05 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901046143522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-05T09:33:06.759803+05:30",
+      "news_url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
     }
   }
 }
