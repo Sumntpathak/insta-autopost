@@ -5913,6 +5913,19 @@
       "news_url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
       "media_id": "18121211954277952",
       "published_at": "2026-12-05T06:33:49.808417+05:30"
+    },
+    "CAL-2026-12-05-0800-dsa": {
+      "id": "CAL-2026-12-05-0800-dsa",
+      "date": "2026-12-05",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 112,
+      "caption": "Chamberlain is giving itself a permanent license to your data and may use it to train AI\n\nChamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be\u2026\n\nSource: The Verge (theverge.com) \u00b7 05 Dec 2026\nRead the full story: https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901034326522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-05T08:03:19.008111+05:30",
+      "news_url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
     }
   }
 }
