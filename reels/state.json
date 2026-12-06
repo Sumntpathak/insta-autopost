@@ -6179,6 +6179,19 @@
       "news_url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
       "media_id": "18090602396316374",
       "published_at": "2026-12-06T14:03:47.733748+05:30"
+    },
+    "CAL-2026-12-06-1530-news": {
+      "id": "CAL-2026-12-06-1530-news",
+      "date": "2026-12-06",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 129,
+      "caption": "OpenAI and Anthropic say their discovery prompted US encryption warning\n\nThe two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.\n\nSource: BBC News (bbc.co.uk) \u00b7 06 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901277515522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-06T15:33:02.335813+05:30",
+      "news_url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
     }
   }
 }
