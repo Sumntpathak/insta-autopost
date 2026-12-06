@@ -6224,6 +6224,15 @@
       "news_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "media_id": "18398722168160863",
       "published_at": "2026-12-06T18:33:38.327825+05:30"
+    },
+    "ASIA-20261206": {
+      "id": "ASIA-20261206",
+      "date": "2026-12-06",
+      "scene": "technology-brief",
+      "caption": "Asia in Seven Headlines | 6 December 2026\n\nDiplomacy, public policy and regional developments across seven newspapers.\n\nTimes are local to each publisher. AI editorial illustrations.\n\nSources\nhttps://www.japantimes.co.jp/news/2026/12/06/japan/duty-free-sales-data/\nhttps://www.koreaherald.com/article/10960474\nhttps://www.scmp.com/news/hong-kong/society/article/3377014/standard-chartered-suspends-online-services-hong-kong-improve-cybersecurity\nhttps://www.straitstimes.com/singapore/singapore-and-oman-upgrade-mutual-diplomatic-representation\nhttps://indianexpress.com/article/india/ladakh-autonomous-hill-development-council-election-results-2026-congress-bjp-turnout-10993760/\nhttps://www.thejakartapost.com/indonesia/2026/12/06/police-name-three-suspects-in-papuan-student-dorm-attack-in-kendari\nhttps://www.dawn.com/news/2049420/dpm-dar-seeks-continued-german-support-for-pakistans-gsp-status-under-new-eu-framework",
+      "status": "publishing",
+      "container_id": "17901312759522936",
+      "attempted_at": "2026-12-06T19:39:56.256695+05:30"
     }
   }
 }
