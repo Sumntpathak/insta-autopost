@@ -6219,9 +6219,11 @@
       "episode": 131,
       "caption": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography\n\nOpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.\n\nSource: The Verge (theverge.com) \u00b7 06 Dec 2026\nRead the full story: https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17901300150522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-06T18:33:01.383611+05:30",
-      "news_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+      "news_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "media_id": "18398722168160863",
+      "published_at": "2026-12-06T18:33:38.327825+05:30"
     }
   }
 }
