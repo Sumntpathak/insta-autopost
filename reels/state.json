@@ -6189,9 +6189,11 @@
       "episode": 129,
       "caption": "OpenAI and Anthropic say their discovery prompted US encryption warning\n\nThe two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.\n\nSource: BBC News (bbc.co.uk) \u00b7 06 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17901277515522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-06T15:33:02.335813+05:30",
-      "news_url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+      "news_url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "media_id": "18505062640109759",
+      "published_at": "2026-12-06T15:33:36.837280+05:30"
     }
   }
 }
