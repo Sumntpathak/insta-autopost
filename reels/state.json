@@ -6426,6 +6426,19 @@
       "news_url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
       "media_id": "18110598899526899",
       "published_at": "2026-12-08T00:04:02.903933+05:30"
+    },
+    "CAL-2026-12-07-2300-automation": {
+      "id": "CAL-2026-12-07-2300-automation",
+      "date": "2026-12-08",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 144,
+      "caption": "The PlayStation 5 is back in stock\n\nThe monumental release of GTA VI has diminished the supply of consoles available at MSRP.\n\nSource: The Verge (theverge.com) \u00b7 08 Dec 2026\nRead the full story: https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901550446522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-08T01:08:30.755974+05:30",
+      "news_url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy"
     }
   }
 }
