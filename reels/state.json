@@ -6411,6 +6411,19 @@
       "attempted_at": "2026-12-07T19:44:20.217378+05:30",
       "media_id": "18352819996281253",
       "published_at": "2026-12-07T19:44:26.810304+05:30"
+    },
+    "CAL-2026-12-07-2130-dsa": {
+      "id": "CAL-2026-12-07-2130-dsa",
+      "date": "2026-12-08",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 143,
+      "caption": "Satellites in the Thermosphere\n\nVisualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine\u2026\n\nSource: NASA (science.nasa.gov) \u00b7 07 Dec 2026\nRead the full story: https://science.nasa.gov/svs/satellites-in-the-thermosphere/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901542361522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-08T00:03:18.490018+05:30",
+      "news_url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/"
     }
   }
 }
