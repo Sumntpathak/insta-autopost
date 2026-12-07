@@ -1,0 +1,182 @@
+{
+  "id": "ASIA-20261207",
+  "date": "2026-12-07",
+  "edition": "Monday, 7 December 2026",
+  "cutoff": "7 DEC · 19:36 IST",
+  "window_start": "2026-12-06T19:36:00+05:30",
+  "window_end": "2026-12-07T19:36:00+05:30",
+  "release_tag": "asia-desk-2026-12-07",
+  "stories": [
+    {
+      "desk": "JAPAN",
+      "source": "The Japan Times",
+      "label": "CHILD ONLINE SAFETY",
+      "headline": "Japan proposes social-media age checks",
+      "deck": "Monday’s outline favours safeguards over a blanket child ban.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/social-media-panel-outline/",
+      "time": "7 Dec · Date only · JST",
+      "published": "2026-12-07",
+      "updated": null,
+      "timezone": "Asia/Tokyo",
+      "precision": "date",
+      "listing": "https://www.japantimes.co.jp/latest-news/1/",
+      "position": 2,
+      "verification_note": "Indexed original checked; direct access restricted. Date-only retained. Proposal status preserved; missing clock unknown.",
+      "verified": true,
+      "published_precision": "date",
+      "updated_precision": "not_exposed"
+    },
+    {
+      "desk": "SOUTH KOREA",
+      "source": "The Korea Herald",
+      "label": "BATTERY PRODUCTION",
+      "headline": "LG Energy restarts seven battery plants",
+      "deck": "Monday’s report says seven of 15 facilities had resumed by 15:00 KST after Sunday’s cyberattack. The remaining restart schedule and extent of damage were still being assessed.",
+      "url": "https://www.koreaherald.com/article/10961452",
+      "time": "7 Dec · 17:43 KST · Updated",
+      "published": "2026-12-07T14:52:17+09:00",
+      "updated": "2026-12-07T17:43:34+09:00",
+      "timezone": "Asia/Seoul",
+      "precision": "second",
+      "listing": "https://www.koreaherald.com/",
+      "position": 1,
+      "verification_note": "Original article and home checked. Fresh Monday partial recovery, distinct from Sunday shutdown. Report version's as-of time preserved. Ransomware not stated as confirmed; no complete restoration, loss amount or customer breach inferred.",
+      "verified": true,
+      "published_precision": "second",
+      "updated_precision": "second"
+    },
+    {
+      "desk": "HONG KONG",
+      "source": "South China Morning Post",
+      "label": "MEDICAL REGULATION",
+      "headline": "Hong Kong marks new medical regulator’s role",
+      "deck": "John Lee says the new body aims to bring safe treatments to patients sooner. Monday’s inaugural conference marks institutional progress; faster access remains an objective.",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377118/new-centre-help-bring-medications-hong-kong-patients-sooner-john-lee-says",
+      "time": "7 Dec · 15:52 HKT · Published",
+      "published": "2026-12-07T15:52:00+08:00",
+      "updated": null,
+      "timezone": "Asia/Hong_Kong",
+      "precision": "minute",
+      "listing": "https://www.scmp.com/news/hong-kong",
+      "position": 1,
+      "verification_note": "Direct access restricted; indexed original SCMP listing and article checked. Fresh Monday inaugural conference. No separate update exposed. Policy objective attributed; no drug approval or health outcome asserted. Indexed ordering may lag live changes.",
+      "verified": true,
+      "published_precision": "minute",
+      "updated_precision": "not_exposed"
+    },
+    {
+      "desk": "SINGAPORE",
+      "source": "The Straits Times",
+      "label": "MALAYSIA EXAM CASE",
+      "headline": "Three teachers plead not guilty over SPM leaks",
+      "deck": "Monday’s court hearing accompanies promises to tighten exam security.",
+      "url": "https://www.straitstimes.com/asia/se-asia/malaysia-exam-leaks-three-suspects-plead-not-guilty-minister-vows-to-tighten-measures",
+      "time": "7 Dec · 21:02 SGT · Updated",
+      "published": "2026-12-07T17:45:00+08:00",
+      "updated": "2026-12-07T21:02:00+08:00",
+      "timezone": "Asia/Singapore",
+      "precision": "minute",
+      "listing": "https://www.straitstimes.com/global",
+      "position": 1,
+      "verification_note": "Original and front page checked. Plea distinguished from verdict; body used. Separate times retained.",
+      "verified": true,
+      "published_precision": "minute",
+      "updated_precision": "minute"
+    },
+    {
+      "desk": "INDIA",
+      "source": "The Indian Express",
+      "label": "MANGROVE RECORDS",
+      "headline": "Records show delays in mangrove replanting",
+      "deck": "Monday’s investigation finds that in six of 11 Mumbai-region projects, saplings were planted two to six years after court permission. That interval starts at clearance, rather than the felling date.",
+      "url": "https://indianexpress.com/article/cities/mumbai/mumbai-mangroves-replanting-delay-bombay-high-court-forest-department-data-mmr-projects-10994940/",
+      "time": "7 Dec · 19:02 IST · Updated",
+      "published": null,
+      "updated": "2026-12-07T19:02:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "precision": "minute",
+      "listing": "https://indianexpress.com/",
+      "position": 1,
+      "verification_note": "Original and home checked. Only Updated exposed; first-publication time unknown. Fresh Monday records-based investigation into earlier projects. Clearance-to-planting interval preserved; no assumption that every planting followed cutting by the same interval. Department survival claims omitted.",
+      "verified": true,
+      "published_precision": "not_exposed",
+      "updated_precision": "minute"
+    },
+    {
+      "desk": "INDONESIA",
+      "source": "The Jakarta Post",
+      "label": "CITIZENSHIP DEBATE",
+      "headline": "Ministers oppose unconditional dual citizenship",
+      "deck": "Monday’s report says the government wants limits and safeguards in the proposed reform. Ministers cite security and land-rights concerns; the debate does not establish a new entitlement.",
+      "url": "https://www.thejakartapost.com/indonesia/2026/12/07/govt-rejects-house-plan-to-allow-unconditional-dual-citizenship",
+      "time": "7 Dec · 14:23 WIB · Published",
+      "published": "2026-12-07T14:23:07+07:00",
+      "updated": null,
+      "timezone": "Asia/Jakarta",
+      "precision": "second",
+      "listing": "https://www.thejakartapost.com/indonesia/",
+      "position": 1,
+      "verification_note": "Direct access restricted; indexed original news-front listing and article checked. Fresh Monday statement, plus attributed Sunday comments. No separate update exposed. Proposed revision distinguished from current law; no individual eligibility guidance inferred. No shared event/wire duplicate.",
+      "verified": true,
+      "published_precision": "second",
+      "updated_precision": "not_exposed"
+    },
+    {
+      "desk": "PAKISTAN",
+      "source": "Dawn",
+      "label": "INTERIM COURT ORDER",
+      "headline": "Lahore court extends protection for Afghan medical students",
+      "deck": "Monday’s interim order keeps deportation on hold.",
+      "url": "https://www.dawn.com/news/2049656/lhc-extends-stay-against-deportation-of-afghan-medical-students",
+      "time": "7 Dec · 17:43 PKT · Updated",
+      "published": "2026-12-07",
+      "updated": "2026-12-07T17:43:00+05:00",
+      "timezone": "Asia/Karachi",
+      "precision": "minute",
+      "listing": "https://www.dawn.com/",
+      "position": 1,
+      "verification_note": "Original and home checked. Date-only publication retained; explicit article update used. Interim scope retained.",
+      "verified": true,
+      "published_precision": "date",
+      "updated_precision": "minute"
+    }
+  ],
+  "selection_note": "Up to first three prominent news stories on recorded front pages reviewed. One distinct story per source, with no shared event or wire-copy duplicate. Japan's LG recovery story excluded in favour of distinct child-safety proposal. New reporting/developments within preceding 24h; earlier events distinguished. Indexed originals used where direct access restricted; live ordering may differ. Missing publication/update clocks remain unknown; date-only timestamps have no invented time.",
+  "reviewed_candidates": {
+    "The Japan Times": [
+      "Extended trading day",
+      "Social-media age checks",
+      "LG battery recovery"
+    ],
+    "The Korea Herald": [
+      "LG partial restart",
+      "Kakao arbitration",
+      "University international strategy"
+    ],
+    "South China Morning Post": [
+      "Medical regulator conference",
+      "Bypass traffic",
+      "Bus collision"
+    ],
+    "The Straits Times": [
+      "SPM court hearing",
+      "StanChart cyberattack sources",
+      "Nasdaq liquidity analysis"
+    ],
+    "The Indian Express": [
+      "Mangrove replanting records",
+      "Poet event",
+      "Actor immigration notice"
+    ],
+    "The Jakarta Post": [
+      "Dual citizenship proposal",
+      "VP selection talks",
+      "Papuan student security"
+    ],
+    "Dawn": [
+      "Afghan student stay",
+      "Iran live",
+      "Reko Diq parliamentary remarks"
+    ]
+  }
+}
