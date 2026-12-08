@@ -6501,6 +6501,19 @@
       "news_url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
       "media_id": "18124722332099785",
       "published_at": "2026-12-08T11:05:41.631307+05:30"
+    },
+    "CAL-2026-12-08-1230-dsa": {
+      "id": "CAL-2026-12-08-1230-dsa",
+      "date": "2026-12-08",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 149,
+      "caption": "Seven key questions about the UK's social media ban for under-16s\n\nWhen will the social media ban come in, what's included, how will age checks work and other questions answered.\n\nSource: BBC News (bbc.co.uk) \u00b7 08 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901621108522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-08T12:33:22.454563+05:30",
+      "news_url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
     }
   }
 }
