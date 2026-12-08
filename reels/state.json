@@ -6602,6 +6602,19 @@
       "news_url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
       "media_id": "18185743372429318",
       "published_at": "2026-12-09T00:03:41.580709+05:30"
+    },
+    "CAL-2026-12-08-2300-automation": {
+      "id": "CAL-2026-12-08-2300-automation",
+      "date": "2026-12-09",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 155,
+      "caption": "NASA\u2019s Perseverance Views Layered Slopes of \u2018Singing Canyon\u2019\n\nNASA\u2019s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed \u201cSinging Canyon.\u201d Bands of light-toned rocky outcrops and\u2026\n\nSource: NASA (science.nasa.gov) \u00b7 08 Dec 2026\nRead the full story: https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901725826522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-09T01:08:36.428898+05:30",
+      "news_url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
     }
   }
 }
