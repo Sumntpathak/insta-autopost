@@ -1,0 +1,199 @@
+{
+  "id": "ASIA-20261208",
+  "date": "2026-12-08",
+  "edition": "Tuesday, 8 December 2026",
+  "cutoff": "8 DEC · 19:41 IST",
+  "window_start": "2026-12-07T19:41:00+05:30",
+  "window_end": "2026-12-08T19:41:00+05:30",
+  "release_tag": "asia-desk-2026-12-08",
+  "stories": [
+    {
+      "desk": "JAPAN",
+      "source": "The Japan Times",
+      "label": "DIPLOMATIC DISPUTE",
+      "headline": "Japan-China ties strained by competing discrimination claims",
+      "deck": "Tuesday’s report tracks the dispute over Koike’s broadcast remarks.",
+      "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/japan-china-relations-koike/",
+      "time": "8 Dec · Date only · JST",
+      "published": "2026-12-08",
+      "updated": null,
+      "timezone": "Asia/Tokyo",
+      "precision": "date",
+      "listing": "https://www.japantimes.co.jp/latest-news/1/",
+      "position": 1,
+      "verification_note": "Indexed original and latest-news front checked; direct access restricted. Date-only publication; no clock or separate update exposed. Tuesday report on earlier remarks and reactions; claims attributed, no motive for railway death inferred.",
+      "published_precision": "date",
+      "updated_precision": "not_exposed",
+      "verified": true
+    },
+    {
+      "desk": "SOUTH KOREA",
+      "source": "The Korea Herald",
+      "label": "JUVENILE JUSTICE",
+      "headline": "Korea proposes lowering criminal responsibility age",
+      "deck": "Tuesday’s plan would lower the threshold from 14 to 13. Parliamentary approval is still required; the ministry says rehabilitation would remain the main response.",
+      "url": "https://www.koreaherald.com/article/10962683",
+      "time": "8 Dec · 14:21 KST · Published",
+      "published": "2026-12-08T14:21:10+09:00",
+      "updated": null,
+      "timezone": "Asia/Seoul",
+      "precision": "second",
+      "listing": "https://www.koreaherald.com/",
+      "position": 1,
+      "verification_note": "Original and home checked. Fresh Tuesday ministry plan; amendment requires parliamentary approval. No update exposed. No implication every young offender would be prosecuted.",
+      "published_precision": "second",
+      "updated_precision": "not_exposed",
+      "verified": true
+    },
+    {
+      "desk": "HONG KONG",
+      "source": "South China Morning Post",
+      "label": "STREET-TRADE COSTS",
+      "headline": "Hong Kong weighs cost of hawker enforcement",
+      "deck": "Tuesday’s analysis contrasts shrinking street trade with largely unchanged staffing. The reported annual cost exceeds HK$800 million; no spending cut was announced.",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377186/hong-kong-spending-too-much-hawker-enforcement-street-selling-fades",
+      "time": "8 Dec · 09:30 HKT · Published",
+      "published": "2026-12-08T09:30:00+08:00",
+      "updated": null,
+      "timezone": "Asia/Hong_Kong",
+      "precision": "minute",
+      "listing": "https://www.scmp.com/news/hong-kong",
+      "position": 2,
+      "verification_note": "Indexed original article and Hong Kong news front checked; direct access restricted. Fresh Tuesday analysis, not a newly enacted policy. No separate update exposed.",
+      "published_precision": "minute",
+      "updated_precision": "not_exposed",
+      "verified": true
+    },
+    {
+      "desk": "SINGAPORE",
+      "source": "The Straits Times",
+      "label": "ROAD-SAFETY TIMELINE",
+      "headline": "Singapore sets date for lower drink-driving limits",
+      "deck": "Tuesday’s announcement schedules the change for March 1, 2027.",
+      "url": "https://www.straitstimes.com/singapore/courts-crime/lower-alcohol-limits-to-curb-drink-driving-will-start-march-1-2027-edwin-tong",
+      "time": "8 Dec · 22:00 SGT · Updated",
+      "published": "2026-12-08T21:00:00+08:00",
+      "updated": "2026-12-08T22:00:00+08:00",
+      "timezone": "Asia/Singapore",
+      "precision": "minute",
+      "listing": "https://www.straitstimes.com/global",
+      "position": 1,
+      "verification_note": "Original and front page checked. Both local clocks retained. Future commencement distinguished from current limits; no individual drinking guidance.",
+      "published_precision": "minute",
+      "updated_precision": "minute",
+      "verified": true
+    },
+    {
+      "desk": "INDIA",
+      "source": "The Indian Express",
+      "label": "REPRESENTATION DEBATE",
+      "headline": "Goa and Assam concerns test delimitation design",
+      "deck": "Tuesday’s explainer separates Goa’s objection to Assembly size from Assam’s regional representation concerns. The Express says the commission’s flexibility remains constrained by the legislative framework.",
+      "url": "https://indianexpress.com/article/explained/explained-politics/goa-assam-cms-on-delimitation-what-can-change-10996977/",
+      "time": "8 Dec · 19:16 IST · Updated",
+      "published": null,
+      "updated": "2026-12-08T19:16:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "precision": "minute",
+      "listing": "https://indianexpress.com/",
+      "position": 1,
+      "verification_note": "Original and home checked. Only Updated exposed; first-publication clock unknown. Tuesday explainer on distinct state-level concerns; no completed commission decision or seat allocation inferred.",
+      "published_precision": "not_exposed",
+      "updated_precision": "minute",
+      "verified": true
+    },
+    {
+      "desk": "INDONESIA",
+      "source": "The Jakarta Post",
+      "label": "POLICE INVESTIGATION",
+      "headline": "Indonesian police allege election survey linked to treason case",
+      "deck": "Tuesday’s report attributes the claim to investigators after Monday’s briefing. Police say a poll explored presidential succession scenarios; these are allegations, not court findings.",
+      "url": "https://www.thejakartapost.com/indonesia/2026/12/08/police-say-listyo-ordered-election-survey-in-treason-plot",
+      "time": "8 Dec · 10:49 WIB · Published",
+      "published": "2026-12-08T10:49:02+07:00",
+      "updated": null,
+      "timezone": "Asia/Jakarta",
+      "precision": "second",
+      "listing": "https://www.thejakartapost.com/indonesia/politics?page=2%3Futm_source%3D%28direct%29",
+      "position": 1,
+      "verification_note": "Indexed original and prominent politics news-front checked, also leading item in publisher's current news index at /culture/index/page/1. Direct access restricted; index path is a publisher-wide news list despite its culture route. Different front snapshots lag; first item in recorded current snapshot selected. Explicit original publication used, not relative front age. No separate update exposed. Prior home/Indonesia leads rejected for stale original publication. Allegations attributed; no guilt, assassination attempt or pollster identity inferred.",
+      "published_precision": "second",
+      "updated_precision": "not_exposed",
+      "verified": true
+    },
+    {
+      "desk": "PAKISTAN",
+      "source": "Dawn",
+      "label": "PARLIAMENTARY RESOLUTION",
+      "headline": "Pakistan Parliament backs KP governor-rule extension",
+      "deck": "Tuesday’s joint-session resolution passed amid opposition protests.",
+      "url": "https://www.dawn.com/news/2049855/joint-parliament-session-approves-resolution-for-extension-of-governors-rule-in-kp-amid-opposition-outcry",
+      "time": "8 Dec · 18:43 PKT · Updated",
+      "published": "2026-12-08",
+      "updated": "2026-12-08T18:43:00+05:00",
+      "timezone": "Asia/Karachi",
+      "precision": "minute",
+      "listing": "https://www.dawn.com/",
+      "position": 1,
+      "verification_note": "Original and home checked. Publication date-only; separate explicit update preserved. Resolution passed amid opposition; no unanimity or extension end date inferred.",
+      "published_precision": "date",
+      "updated_precision": "minute",
+      "verified": true
+    }
+  ],
+  "selection_note": "First three prominent news items on recorded fronts reviewed. One distinct story per newspaper; no shared event or wire-copy duplicate. Fresh reporting/developments within preceding 24 hours, with older underlying events distinguished. Date-only publication retains uncertainty within the local day; no clock invented. Indexed publisher originals used where direct access restricted; indexed ordering can lag. Missing publication or update timestamps remain null, not fabricated.",
+  "reviewed_candidates": {
+    "The Japan Times": [
+      "Koike / China-Japan discrimination dispute",
+      "Nvidia lawyer hearing",
+      "Watkins football report"
+    ],
+    "The Korea Herald": [
+      "Criminal responsibility age proposal",
+      "Army GPU bottleneck",
+      "Australian skateboard journey"
+    ],
+    "South China Morning Post": [
+      "Truck-crane accident",
+      "Hawker enforcement costs",
+      "Abby Choi forensics retrospective"
+    ],
+    "The Straits Times": [
+      "Lower drink-driving limits timetable",
+      "Airfare forecast",
+      "Changi baggage delivery"
+    ],
+    "The Indian Express": [
+      "Goa and Assam delimitation concerns",
+      "Urdu press commentary",
+      "Akhilesh Ayodhya visit"
+    ],
+    "The Jakarta Post": [
+      "Police election survey allegation — current prominent politics front, selected",
+      "Papua hoaxes crackdown — original Dec 7 19:55:42 WIB, stale",
+      "Amran VP support — original Dec 7 20:14:15 WIB, stale"
+    ],
+    "Dawn": [
+      "KP governor-rule extension",
+      "Kurram border soldiers",
+      "Afghanistan strike"
+    ]
+  },
+  "additional_jakarta_front_checks": {
+    "indonesia": [
+      "Bengkayang police services — original Dec 7 17:00:23 WIB, stale",
+      "Papua departures — original Dec 7 15:17:33 WIB, stale",
+      "Papua hoaxes — stale"
+    ],
+    "home": [
+      "Amran VP — stale",
+      "Papua hoaxes — stale",
+      "Business margins — not selected"
+    ],
+    "current_news_index": [
+      "Police election survey allegation — selected",
+      "Riau daycare — original Dec 7 18:45:57 WIB, stale",
+      "Asian equities — opinion, excluded"
+    ]
+  }
+}
