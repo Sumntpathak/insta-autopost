@@ -6471,6 +6471,19 @@
       "news_url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
       "media_id": "18116219108179267",
       "published_at": "2026-12-08T08:04:08.554050+05:30"
+    },
+    "CAL-2026-12-08-0930-automation": {
+      "id": "CAL-2026-12-08-0930-automation",
+      "date": "2026-12-08",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 147,
+      "caption": "NASA\u2019s Roman Space Telescope First Images Revealed\n\nNASA administrator Jared Isaacman presents one of the first images from NASA\u2019s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this\u2026\n\nSource: NASA (nasa.gov) \u00b7 08 Dec 2026\nRead the full story: https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901604164522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-08T09:33:25.975412+05:30",
+      "news_url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
     }
   }
 }
