@@ -6456,6 +6456,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "media_id": "18128731177923597",
       "published_at": "2026-12-08T06:34:11.609623+05:30"
+    },
+    "CAL-2026-12-08-0800-dsa": {
+      "id": "CAL-2026-12-08-0800-dsa",
+      "date": "2026-12-08",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 146,
+      "caption": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders\n\n\"I think you'll just be left in a state of wonder at what is out there.\"\n\nSource: Ars Technica (arstechnica.com) \u00b7 08 Dec 2026\nRead the full story: https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901592953522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-08T08:03:34.151239+05:30",
+      "news_url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
     }
   }
 }
