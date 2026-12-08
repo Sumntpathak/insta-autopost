@@ -6576,6 +6576,15 @@
       "news_url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
       "media_id": "18116923660879323",
       "published_at": "2026-12-08T18:37:03.067029+05:30"
+    },
+    "ASIA-20261208": {
+      "id": "ASIA-20261208",
+      "date": "2026-12-08",
+      "scene": "technology-brief",
+      "caption": "Asia in Seven Headlines | 8 December 2026\n\nDiplomacy, public policy and regional developments across seven newspapers.\n\nTimes are local to each publisher. AI editorial illustrations.\n\nSources\nhttps://www.japantimes.co.jp/news/2026/12/08/japan/japan-china-relations-koike/\nhttps://www.koreaherald.com/article/10962683\nhttps://www.scmp.com/news/hong-kong/society/article/3377186/hong-kong-spending-too-much-hawker-enforcement-street-selling-fades\nhttps://www.straitstimes.com/singapore/courts-crime/lower-alcohol-limits-to-curb-drink-driving-will-start-march-1-2027-edwin-tong\nhttps://indianexpress.com/article/explained/explained-politics/goa-assam-cms-on-delimitation-what-can-change-10996977/\nhttps://www.thejakartapost.com/indonesia/2026/12/08/police-say-listyo-ordered-election-survey-in-treason-plot\nhttps://www.dawn.com/news/2049855/joint-parliament-session-approves-resolution-for-extension-of-governors-rule-in-kp-amid-opposition-outcry",
+      "status": "publishing",
+      "container_id": "17901677934522936",
+      "attempted_at": "2026-12-08T19:47:47.582792+05:30"
     }
   }
 }
