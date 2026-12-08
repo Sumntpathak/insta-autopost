@@ -6516,6 +6516,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
       "media_id": "17953913997385624",
       "published_at": "2026-12-08T12:33:56.733737+05:30"
+    },
+    "CAL-2026-12-08-1400-automation": {
+      "id": "CAL-2026-12-08-1400-automation",
+      "date": "2026-12-08",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 150,
+      "caption": "Recovered files expose years of bar exam tampering in Arkansas\n\nAlleged tampering went on for 5 years.\n\nSource: Ars Technica (arstechnica.com) \u00b7 08 Dec 2026\nRead the full story: https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901630399522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-08T14:03:13.628496+05:30",
+      "news_url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/"
     }
   }
 }
