@@ -6662,6 +6662,19 @@
       "news_url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
       "media_id": "18141551830779803",
       "published_at": "2026-12-09T09:33:50.825547+05:30"
+    },
+    "CAL-2026-12-09-1100-news": {
+      "id": "CAL-2026-12-09-1100-news",
+      "date": "2026-12-09",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 159,
+      "caption": "Perseverance Update: When Hearing Hoofbeats, Think\u2026 Zebras\n\nWritten by Hayley O\u2019Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on\u2026\n\nSource: NASA (science.nasa.gov) \u00b7 09 Dec 2026\nRead the full story: https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901798507522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-09T11:03:24.835475+05:30",
+      "news_url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/"
     }
   }
 }
