@@ -6647,6 +6647,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "media_id": "18130389037911728",
       "published_at": "2026-12-09T08:04:14.418547+05:30"
+    },
+    "CAL-2026-12-09-0930-automation": {
+      "id": "CAL-2026-12-09-0930-automation",
+      "date": "2026-12-09",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 158,
+      "caption": "Man lands in ICU after eating bear meat salad riddled with sinister worms\n\nIn a bear vs. human vs. worms matchup, the worms have a sinister edge.\n\nSource: Ars Technica (arstechnica.com) \u00b7 09 Dec 2026\nRead the full story: https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901788802522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-09T09:33:12.899420+05:30",
+      "news_url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/"
     }
   }
 }
