@@ -6732,9 +6732,11 @@
       "episode": 163,
       "caption": "Hunting for Hidden Fires in the Amazon\n\nNASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.\n\nSource: NASA (science.nasa.gov) \u00b7 09 Dec 2026\nRead the full story: https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17901847146522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-09T17:03:21.105577+05:30",
-      "news_url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/"
+      "news_url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "media_id": "17992706159878671",
+      "published_at": "2026-12-09T17:03:58.389237+05:30"
     }
   }
 }
