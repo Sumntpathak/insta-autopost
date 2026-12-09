@@ -1,0 +1,191 @@
+{
+  "edition_id": "ASIA-20261209",
+  "date": "2026-12-09",
+  "status": "held_source_freshness",
+  "published": false,
+  "media_id": null,
+  "publishing_run_url": null,
+  "release_tag": null,
+  "reviewed_at": "2026-12-09T19:52:00+05:30",
+  "window_start": "2026-12-08T19:52:00+05:30",
+  "window_end": "2026-12-09T19:52:00+05:30",
+  "journal_check": {
+    "path": "reels/state.json",
+    "edition_record": null,
+    "checked": "2026-12-09T19:50:00+05:30"
+  },
+  "blocker": "No eligible Jakarta Post story among the first three prominently displayed home-page news stories. All three originals predate the preceding 24-hour window; no newer update is exposed. December 9 URL/display dates and relative front-page ages are not proof of fresh publication.",
+  "action": "No artwork, slides, publishing workflow, release or Meta submission created. Edition journal key remains unconsumed. Temporary editorial eligibility issue, not an authentication or publishing capability failure.",
+  "jakarta_home": "https://www.thejakartapost.com/",
+  "jakarta_candidates": [
+    {
+      "position": 1,
+      "title": "Middle class struggling to square income with inflation",
+      "url": "https://www.thejakartapost.com/business/2026/12/09/middle-class-struggling-to-square-income-with-inflation",
+      "published": "2026-12-08T19:50:49+07:00",
+      "published_ist": "2026-12-08T18:20:49+05:30",
+      "updated": null,
+      "timezone": "Asia/Jakarta",
+      "timezone_abbreviation": "WIB",
+      "reason": "Older than 24 hours",
+      "evidence_ref": "turn550638352search0"
+    },
+    {
+      "position": 2,
+      "title": "RI reiterates unchanged South China Sea stance",
+      "url": "https://www.thejakartapost.com/world/2026/12/09/ri-reiterates-unchanged-south-china-sea-stance",
+      "published": "2026-12-08T20:39:29+07:00",
+      "published_ist": "2026-12-08T19:09:29+05:30",
+      "updated": null,
+      "timezone": "Asia/Jakarta",
+      "timezone_abbreviation": "WIB",
+      "reason": "Older than 24 hours",
+      "evidence_ref": "turn633313306search0"
+    },
+    {
+      "position": 3,
+      "title": "Five teenage girls detained over alleged assault of schoolmate",
+      "url": "https://www.thejakartapost.com/indonesia/2026/12/09/five-teenage-girls-detained-over-alleged-assault-of-schoolmate",
+      "published": "2026-12-08T18:54:58+07:00",
+      "published_ist": "2026-12-08T17:24:58+05:30",
+      "updated": null,
+      "timezone": "Asia/Jakarta",
+      "timezone_abbreviation": "WIB",
+      "reason": "Older than 24 hours",
+      "evidence_ref": "turn707832002search0"
+    }
+  ],
+  "other_source_candidates": [
+    {
+      "source": "The Japan Times",
+      "title": "Namie evacuation change planned",
+      "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/namie-fukushima-evacuation-order/",
+      "published": "2026-12-09",
+      "updated": null,
+      "published_precision": "date",
+      "updated_precision": "not_exposed",
+      "timezone": "Asia/Tokyo",
+      "label": "Date only · JST",
+      "listing": "https://www.japantimes.co.jp/latest-news/1/",
+      "position": 3,
+      "relevance": "Wednesday announcement; future change.",
+      "evidence_ref": "turn318348868search3"
+    },
+    {
+      "source": "The Korea Herald",
+      "title": "Chief justice impeachment motion filed",
+      "url": "https://www.koreaherald.com/article/10964357",
+      "published": "2026-12-09T15:18:39+09:00",
+      "updated": "2026-12-09T19:38:45+09:00",
+      "published_precision": "second",
+      "updated_precision": "second",
+      "timezone": "Asia/Seoul",
+      "listing": "https://www.koreaherald.com/",
+      "position": 1,
+      "relevance": "Fresh Wednesday motion; vote and trial remain conditional.",
+      "evidence_ref": "turn840605633view0"
+    },
+    {
+      "source": "South China Morning Post",
+      "title": "Turnitin breach affects Hong Kong users",
+      "url": "https://www.scmp.com/news/hong-kong/article/3377425/16000-affected-plagiarism-checker-turnitin-breach-across-4-hong-kong-schools",
+      "published": "2026-12-09T16:53:00+08:00",
+      "updated": "2026-12-09T17:39:00+08:00",
+      "published_precision": "minute",
+      "updated_precision": "minute",
+      "timezone": "Asia/Hong_Kong",
+      "listing": "https://www.scmp.com/news/hong-kong?module=latest&pgtype=homepage",
+      "position": 1,
+      "relevance": "Fresh local impact disclosure of earlier breach.",
+      "verification_note": "Indexed originals accessible; direct access restricted. Earlier canonical snapshot updated 16:55, later ?pgtype=live snapshot 17:39. Front headline later changes four institutions to five universities; institution count requires recheck before publishing. Not used in a published slide.",
+      "evidence_ref": "turn318348868search1"
+    },
+    {
+      "source": "The Straits Times",
+      "title": "Singapore envoy accepts apology",
+      "url": "https://www.straitstimes.com/asia/east-asia/spore-ambassador-to-south-korea-accepts-lawmakers-apology-for-disparaging-remarks",
+      "published": "2026-12-09T20:39:00+08:00",
+      "updated": "2026-12-09T21:41:00+08:00",
+      "published_precision": "minute",
+      "updated_precision": "minute",
+      "timezone": "Asia/Singapore",
+      "listing": "https://www.straitstimes.com/global",
+      "position": 2,
+      "relevance": "Wednesday response to earlier comments.",
+      "evidence_ref": "turn550638352view4"
+    },
+    {
+      "source": "The Indian Express",
+      "title": "Mumbai ward funding investigation",
+      "url": "https://indianexpress.com/article/express-exclusive/bmc-mumbai-ward-funds-bjp-shiv-sena-ncp-rti-express-investigation-10997590/",
+      "published": null,
+      "updated": "2026-12-09T19:28:00+05:30",
+      "published_precision": "not_exposed",
+      "updated_precision": "minute",
+      "timezone": "Asia/Kolkata",
+      "listing": "https://indianexpress.com/",
+      "position": 2,
+      "relevance": "Fresh RTI-based investigation into earlier disbursements; discretionary funding pools distinguished from entire municipal budget.",
+      "evidence_ref": "turn998848105view1"
+    },
+    {
+      "source": "Dawn",
+      "title": "Pakistan seeks US security cooperation",
+      "url": "https://www.dawn.com/news/2050110/pm-shehbaz-emphasises-cooperation-between-pakistan-us-in-countering-terrorism",
+      "published": "2026-12-09",
+      "updated": "2026-12-09T18:46:00+05:00",
+      "published_precision": "date",
+      "updated_precision": "minute",
+      "timezone": "Asia/Karachi",
+      "listing": "https://www.dawn.com/",
+      "position": 1,
+      "relevance": "Wednesday meeting.",
+      "verification_note": "Original publication date-only. Home clock 18:41 not substituted for missing original publication clock.",
+      "evidence_ref": "turn998848105view0"
+    }
+  ],
+  "reviewed_first_three": {
+    "The Japan Times": [
+      "Pentagon/Japan defense meeting",
+      "Aozora M&A outlook",
+      "Namie evacuation order"
+    ],
+    "The Korea Herald": [
+      "Chief justice impeachment motion",
+      "Korea-US wartime command split",
+      "K-pop stalking protections"
+    ],
+    "South China Morning Post": [
+      "Turnitin breach",
+      "Red-sky weather",
+      "Northbound booking exemptions"
+    ],
+    "The Straits Times": [
+      "Nvidia-linked firm director",
+      "Singapore envoy apology",
+      "High Commissioner robbery testimony"
+    ],
+    "The Indian Express": [
+      "Congress-SP seat stalemate",
+      "Mumbai ward funding investigation",
+      "Stalin birthday message"
+    ],
+    "The Jakarta Post": [
+      "Middle-class incomes",
+      "South China Sea stance",
+      "Riau school assault arrests"
+    ],
+    "Dawn": [
+      "Pakistan-US meeting",
+      "Balochistan airstrike claim denial",
+      "Iran live coverage"
+    ]
+  },
+  "notes": [
+    "Editorials excluded from Jakarta news count.",
+    "One distinct event per proposed source; no selected shared-event or wire duplicate.",
+    "Missing clocks remain unknown; no time invented for date-only fields.",
+    "Search-indexed publisher originals used where direct access restricted. Front order can change or lag.",
+    "This audit is a held draft, not a finished carousel or publishing confirmation."
+  ]
+}
