@@ -6617,6 +6617,19 @@
       "news_url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
       "media_id": "17956355283319241",
       "published_at": "2026-12-09T01:09:16.816032+05:30"
+    },
+    "CAL-2026-12-09-0630-news": {
+      "id": "CAL-2026-12-09-0630-news",
+      "date": "2026-12-09",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 156,
+      "caption": "Skydance\u2019s co-CEO thinks it could be as big as YouTube\n\nSkydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership.\n\nSource: The Verge (theverge.com) \u00b7 09 Dec 2026\nRead the full story: https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901768723522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-09T06:33:25.397726+05:30",
+      "news_url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube"
     }
   }
 }
