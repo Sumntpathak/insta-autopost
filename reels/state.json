@@ -6842,6 +6842,19 @@
       "news_url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
       "media_id": "18130564544512357",
       "published_at": "2026-12-10T09:33:38.085401+05:30"
+    },
+    "CAL-2026-12-10-1100-news": {
+      "id": "CAL-2026-12-10-1100-news",
+      "date": "2026-12-10",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 171,
+      "caption": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life\n\nIn 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a\u2026\n\nSource: NASA (science.nasa.gov) \u00b7 10 Dec 2026\nRead the full story: https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17901994395522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-10T11:03:29.373681+05:30",
+      "news_url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/"
     }
   }
 }
