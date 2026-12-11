@@ -7108,6 +7108,19 @@
       "news_url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
       "media_id": "18038613545672868",
       "published_at": "2026-12-11T17:03:44.947075+05:30"
+    },
+    "CAL-2026-12-11-1830-automation": {
+      "id": "CAL-2026-12-11-1830-automation",
+      "date": "2026-12-11",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 188,
+      "caption": "Meta\u2019s Muse Charm is a little too cute\n\nThe Muse Charm lives up to its name: It is charming.\n\nSource: The Verge (theverge.com) \u00b7 11 Dec 2026\nRead the full story: https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902275525522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-11T18:33:12.640844+05:30",
+      "news_url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
     }
   }
 }
