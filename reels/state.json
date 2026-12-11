@@ -7138,6 +7138,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
       "media_id": "18457716817192089",
       "published_at": "2026-12-11T20:04:12.871468+05:30"
+    },
+    "CAL-2026-12-11-2130-dsa": {
+      "id": "CAL-2026-12-11-2130-dsa",
+      "date": "2026-12-12",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 190,
+      "caption": "Why I didn\u2019t miss CarPlay while driving the Rivian R2\n\nRivian\u2019s UI/UX impresses me, but life without CarPlay may have a cost.\n\nSource: Ars Technica (arstechnica.com) \u00b7 11 Dec 2026\nRead the full story: https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902336377522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-12T00:03:21.260402+05:30",
+      "news_url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/"
     }
   }
 }
