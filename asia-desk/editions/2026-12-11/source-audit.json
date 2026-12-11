@@ -1,0 +1,152 @@
+{
+  "edition_id": "ASIA-20261211",
+  "date": "2026-12-11",
+  "status": "held_source_verification",
+  "published": false,
+  "media_id": null,
+  "publishing_run_url": null,
+  "release_tag": null,
+  "reviewed_at": "2026-12-11T19:54:00+05:30",
+  "window_start": "2026-12-10T19:54:00+05:30",
+  "window_end": "2026-12-11T19:54:00+05:30",
+  "journal_check": {
+    "path": "reels/state.json",
+    "edition_record": null
+  },
+  "blocker": "No eligible Jakarta Post candidate could be verified from the first three prominent stories in the available latest-news front snapshot. Each original predates the 24-hour window; no newer update verified. Home snapshot also lags. Live-browser fallback failed with a transient connection error, so current live prominence could not be reconciled.",
+  "action": "No artwork, slides, publishing workflow, release or Meta submission created. Journal key remains unconsumed. Temporary source-verification/access hold; no publishing capability error established.",
+  "jakarta_news_front": "https://www.thejakartapost.com/latest",
+  "jakarta_news_front_evidence": "turn199121364search0",
+  "jakarta_candidates": [
+    {
+      "position": 1,
+      "title": "Papua's rights crisis takes center stage on Human Rights Day",
+      "url": "https://www.thejakartapost.com/indonesia/2026/12/10/papuas-rights-crisis-takes-center-stage-on-human-rights-day",
+      "published": "2026-12-10T19:08:10+07:00",
+      "published_ist": "2026-12-10T17:38:10+05:30",
+      "updated": null,
+      "timezone": "Asia/Jakarta",
+      "timezone_abbreviation": "WIB",
+      "reason": "Older than 24 hours; no newer update verified",
+      "evidence_ref": "turn334003730search1"
+    },
+    {
+      "position": 2,
+      "title": "Indonesia's $50b smart-city push tests fragile ties with Chinese investors",
+      "url": "https://www.thejakartapost.com/business/2026/12/10/indonesias-50b-smart-city-push-tests-fragile-ties-with-chinese-investors",
+      "published": "2026-12-10T15:40:36+07:00",
+      "published_ist": "2026-12-10T14:10:36+05:30",
+      "updated": null,
+      "timezone": "Asia/Jakarta",
+      "timezone_abbreviation": "WIB",
+      "reason": "Older than 24 hours; no newer update verified",
+      "evidence_ref": "turn334003730search0"
+    },
+    {
+      "position": 3,
+      "title": "BPJS hospital exits raise questions over patient care",
+      "url": "https://www.thejakartapost.com/indonesia/2026/12/10/bpjs-hospital-exits-raise-questions-over-patient-care",
+      "published": "2026-12-10T16:28:07+07:00",
+      "published_ist": "2026-12-10T14:58:07+05:30",
+      "updated": null,
+      "timezone": "Asia/Jakarta",
+      "timezone_abbreviation": "WIB",
+      "reason": "Older than 24 hours; no newer update verified",
+      "evidence_ref": "turn334003730search2"
+    }
+  ],
+  "other_source_candidates": [
+    {
+      "source": "The Korea Herald",
+      "title": "Chief justice legal process explainer",
+      "url": "https://www.koreaherald.com/article/10967182",
+      "published": "2026-12-11T17:38:26+09:00",
+      "updated": null,
+      "published_precision": "second",
+      "updated_precision": "not_exposed",
+      "timezone": "Asia/Seoul",
+      "listing": "https://www.koreaherald.com/",
+      "position": 1,
+      "note": "New Friday analysis, not a new parliamentary vote or removal decision.",
+      "evidence_ref": "turn422492620view0"
+    },
+    {
+      "source": "The Straits Times",
+      "title": "Singapore childcare leave timetable",
+      "url": "https://www.straitstimes.com/singapore/parenting-education/enhanced-childcare-leave-to-be-mandatory-from-jan-2028-public-service-to-implement-it-from-july-2027",
+      "published": "2026-12-11T17:53:00+08:00",
+      "updated": "2026-12-11T21:37:00+08:00",
+      "published_precision": "minute",
+      "updated_precision": "minute",
+      "timezone": "Asia/Singapore",
+      "listing": "https://www.straitstimes.com/global",
+      "position": 1,
+      "note": "Friday announcement; future implementation dates.",
+      "evidence_ref": "turn422492620view1"
+    },
+    {
+      "source": "The Indian Express",
+      "title": "Sohrabuddin case witness concerns",
+      "url": "https://indianexpress.com/article/legal-news/sohrabuddin-sheikh-encounter-case-supreme-court-witnesses-turn-hostile-cbi-verdict-criminal-justice-system-11001756/",
+      "published": null,
+      "updated": "2026-12-11T19:34:00+05:30",
+      "published_precision": "not_exposed",
+      "updated_precision": "minute",
+      "timezone": "Asia/Kolkata",
+      "listing": "https://indianexpress.com/",
+      "position": 1,
+      "note": "Friday hearing; oral observations about system credibility not guilt or innocence.",
+      "evidence_ref": "turn422492620view2"
+    },
+    {
+      "source": "Dawn",
+      "title": "Minister conditions border reopening on security",
+      "url": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
+      "published": "2026-12-11",
+      "updated": "2026-12-11T17:58:00+05:00",
+      "published_precision": "date",
+      "updated_precision": "minute",
+      "timezone": "Asia/Karachi",
+      "listing": "https://www.dawn.com/",
+      "position": 1,
+      "note": "Original date-only; explicit update retained.",
+      "evidence_ref": "turn892923378view0"
+    }
+  ],
+  "reviewed_front_candidates": {
+    "The Korea Herald": [
+      "Chief justice legal battle",
+      "Samsung/Meta AI glasses",
+      "Samsung chairman's son deployment"
+    ],
+    "The Straits Times": [
+      "Enhanced childcare leave",
+      "Indonesia VP selection",
+      "Haze law company notices"
+    ],
+    "The Indian Express": [
+      "Sohrabuddin hearing",
+      "Sri Lanka cricket batsman",
+      "Prashant Kishor/Congress"
+    ],
+    "Dawn": [
+      "Border crossings/security",
+      "Yemen live coverage",
+      "Naqvi/US diplomat meeting"
+    ],
+    "The Jakarta Post": [
+      "Papua rights report",
+      "Smart-city investment report",
+      "BPJS hospital exits"
+    ]
+  },
+  "incomplete_source_review": [
+    "The Japan Times and SCMP discovery returned original articles, but current prominent front ordering was not established before the source hold. No final story selected for either."
+  ],
+  "access_notes": [
+    "Direct publisher opens restricted for Japan Times, SCMP and Jakarta Post.",
+    "Indexed home/latest snapshots can lag live page order. Relative ages not used as publication timestamps.",
+    "Attempt to open the live Jakarta latest page failed due to browser transport disconnection; no live content was obtained.",
+    "No publication action was attempted. This audit is a held partial result."
+  ]
+}
