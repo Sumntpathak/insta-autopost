@@ -7093,6 +7093,19 @@
       "news_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
       "media_id": "18141564064654329",
       "published_at": "2026-12-11T15:34:34.621165+05:30"
+    },
+    "CAL-2026-12-11-1700-dsa": {
+      "id": "CAL-2026-12-11-1700-dsa",
+      "date": "2026-12-11",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 187,
+      "caption": "Twin Cyclones, Opposite Spin\n\nSeparated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.\n\nSource: NASA (science.nasa.gov) \u00b7 11 Dec 2026\nRead the full story: https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902256703522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-11T17:03:08.939315+05:30",
+      "news_url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
     }
   }
 }
