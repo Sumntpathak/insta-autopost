@@ -7088,9 +7088,11 @@
       "episode": 186,
       "caption": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all\n\nThousands of organizations have already been hit by NemesIIS exploits.\n\nSource: Ars Technica (arstechnica.com) \u00b7 11 Dec 2026\nRead the full story: https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17902243350522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-11T15:33:28.474355+05:30",
-      "news_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+      "news_url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "media_id": "18141564064654329",
+      "published_at": "2026-12-11T15:34:34.621165+05:30"
     }
   }
 }
