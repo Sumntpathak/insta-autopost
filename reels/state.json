@@ -7048,6 +7048,19 @@
       "news_url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
       "media_id": "18021552608973453",
       "published_at": "2026-12-11T11:03:39.071315+05:30"
+    },
+    "CAL-2026-12-11-1230-dsa": {
+      "id": "CAL-2026-12-11-1230-dsa",
+      "date": "2026-12-11",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 184,
+      "caption": "Big Walk developer says \u2018Free Palestine\u2019 and calls for Xbox boycott at The Game Awards\n\nBig Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25\u2026\n\nSource: The Verge (theverge.com) \u00b7 11 Dec 2026\nRead the full story: https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902216011522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-11T12:33:00.364000+05:30",
+      "news_url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
     }
   }
 }
