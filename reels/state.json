@@ -7033,6 +7033,19 @@
       "news_url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
       "media_id": "18096310739227454",
       "published_at": "2026-12-11T09:34:41.924126+05:30"
+    },
+    "CAL-2026-12-11-1100-news": {
+      "id": "CAL-2026-12-11-1100-news",
+      "date": "2026-12-11",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 183,
+      "caption": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers\n\nAfter a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers\u2026\n\nSource: NASA (science.nasa.gov) \u00b7 11 Dec 2026\nRead the full story: https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902204335522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-11T11:03:06.614300+05:30",
+      "news_url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
     }
   }
 }
