@@ -7153,6 +7153,19 @@
       "news_url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
       "media_id": "18142525879682517",
       "published_at": "2026-12-12T00:03:58.065887+05:30"
+    },
+    "CAL-2026-12-11-2300-automation": {
+      "id": "CAL-2026-12-11-2300-automation",
+      "date": "2026-12-12",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 191,
+      "caption": "Historical Wind Tunnel Gallery\n\nBEGINNER\u2019S GUIDE TO AERONAUTICS As an additional feature for the Beginner\u2019s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.\n\nSource: NASA (nasa.gov) \u00b7 12 Dec 2026\nRead the full story: https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902343985522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-12T01:08:25.262186+05:30",
+      "news_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/"
     }
   }
 }
