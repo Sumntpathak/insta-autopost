@@ -7183,6 +7183,19 @@
       "news_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "media_id": "18119038418613692",
       "published_at": "2026-12-12T06:33:29.481776+05:30"
+    },
+    "CAL-2026-12-12-0800-dsa": {
+      "id": "CAL-2026-12-12-0800-dsa",
+      "date": "2026-12-12",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 193,
+      "caption": "Ryanair reports data breach, affecting half a million passengers\n\nUK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.\n\nSource: BBC News (bbc.co.uk) \u00b7 12 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902404039522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-12T08:02:48.551130+05:30",
+      "news_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
     }
   }
 }
