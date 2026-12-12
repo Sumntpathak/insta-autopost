@@ -7273,6 +7273,19 @@
       "news_url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
       "media_id": "17904972681680975",
       "published_at": "2026-12-12T15:33:38.026527+05:30"
+    },
+    "CAL-2026-12-12-1700-dsa": {
+      "id": "CAL-2026-12-12-1700-dsa",
+      "date": "2026-12-12",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 199,
+      "caption": "Motion of Free Falling Object\n\nBEGINNER\u2019S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the\u2026\n\nSource: NASA (nasa.gov) \u00b7 11 Dec 2026\nRead the full story: https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902477218522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-12T17:02:31.096051+05:30",
+      "news_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/"
     }
   }
 }
