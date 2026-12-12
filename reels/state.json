@@ -7309,9 +7309,11 @@
       "date": "2026-12-12",
       "scene": "technology-brief",
       "caption": "Asia in Seven Headlines | 12 December 2026\n\nPolicy, business and community developments across seven newspapers.\n\nTimes are local to each publisher. AI editorial illustrations.\n\nSources\nhttps://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/\nhttps://www.koreaherald.com/article/10967153\nhttps://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377821/hong-kong-aiming-gold-standard-bullion-trading-not-just-storage-officials\nhttps://www.straitstimes.com/asia/se-asia/malaysias-new-china-financed-railway-east-coast-rail-link-launches-maiden-journey\nhttps://indianexpress.com/article/explained/amca-india-fifth-generation-fighter-jet-bharat-forge-consortium-11002915/\nhttps://www.thejakartapost.com/indonesia/2026/12/12/city-backed-fight-club-seeks-to-curb-street-brawls-under-jakarta-overpass\nhttps://www.dawn.com/news/2050766/pm-shehbaz-says-maritime-security-linked-to-economic-security",
-      "status": "publishing",
+      "status": "published",
       "container_id": "17902503795522936",
-      "attempted_at": "2026-12-12T19:27:13.453713+05:30"
+      "attempted_at": "2026-12-12T19:27:13.453713+05:30",
+      "media_id": "17929750815437696",
+      "published_at": "2026-12-12T19:27:22.607837+05:30"
     }
   }
 }
