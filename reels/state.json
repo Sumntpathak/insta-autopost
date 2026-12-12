@@ -7329,6 +7329,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
       "media_id": "18186484822430812",
       "published_at": "2026-12-13T00:04:04.129948+05:30"
+    },
+    "CAL-2026-12-12-2300-automation": {
+      "id": "CAL-2026-12-12-2300-automation",
+      "date": "2026-12-13",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 202,
+      "caption": "For sale: Custom space program, ready to launch\n\nCountries no longer need a national space program.\n\nSource: Ars Technica (arstechnica.com) \u00b7 12 Dec 2026\nRead the full story: https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902561788522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-13T01:08:17.211882+05:30",
+      "news_url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
     }
   }
 }
