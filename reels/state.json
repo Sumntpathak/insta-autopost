@@ -7500,9 +7500,11 @@
       "date": "2026-12-13",
       "scene": "technology-brief",
       "caption": "Asia in Seven Headlines | 13 December 2026\n\nPolicy, business and community developments across seven newspapers.\n\nTimes are local to each publisher. AI editorial illustrations.\n\nSources\nhttps://www.japantimes.co.jp/news/2026/12/13/japan/japan-eu-economic-security-cooperation/\nhttps://www.koreaherald.com/article/10967830\nhttps://www.scmp.com/news/hong-kong/society/article/3377906/he-rarely-rested-handyman-who-died-pit-fall-worked-weekend-shifts-decade\nhttps://www.straitstimes.com/singapore/sia-flight-from-amsterdam-to-singapore-diverted-to-istanbul-after-cabin-smoke\nhttps://indianexpress.com/article/explained/explained-economics/the-india-canada-trade-deal-gains-on-tariffs-unknowns-11003747/\nhttps://www.thejakartapost.com/indonesia/2026/12/13/papua-unrest-puts-new-vp-under-pressure\nhttps://www.dawn.com/news/2050962/at-milan-roadshow-privatisation-commission-seeks-interest-in-outsourcing-of-islamabad-international-airport",
-      "status": "publishing",
+      "status": "published",
       "container_id": "17902716030522936",
-      "attempted_at": "2026-12-13T20:06:30.192369+05:30"
+      "attempted_at": "2026-12-13T20:06:30.192369+05:30",
+      "media_id": "18149982253585895",
+      "published_at": "2026-12-13T20:06:36.460487+05:30"
     }
   }
 }
