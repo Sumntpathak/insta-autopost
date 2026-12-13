@@ -7359,6 +7359,19 @@
       "news_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
       "media_id": "18029456870939447",
       "published_at": "2026-12-13T06:33:44.952875+05:30"
+    },
+    "CAL-2026-12-13-0800-dsa": {
+      "id": "CAL-2026-12-13-0800-dsa",
+      "date": "2026-12-13",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 204,
+      "caption": "Researchers derailed AI cyberattacks with video games\n\nSecurity firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.\n\nSource: The Verge (theverge.com) \u00b7 13 Dec 2026\nRead the full story: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902607388522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-13T08:03:13.926133+05:30",
+      "news_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     }
   }
 }
