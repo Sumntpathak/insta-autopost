@@ -7505,6 +7505,19 @@
       "attempted_at": "2026-12-13T20:06:30.192369+05:30",
       "media_id": "18149982253585895",
       "published_at": "2026-12-13T20:06:36.460487+05:30"
+    },
+    "CAL-2026-12-13-2130-dsa": {
+      "id": "CAL-2026-12-13-2130-dsa",
+      "date": "2026-12-14",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 213,
+      "caption": "El Ni\u00f1os can trigger disease outbreaks. Can surveillance get ahead of it?\n\nAs \"Super El Ni\u00f1o\u201d breaks records, an early-warning model can help detect disease.\n\nSource: Ars Technica (arstechnica.com) \u00b7 13 Dec 2026\nRead the full story: https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902758267522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-14T00:03:23.941880+05:30",
+      "news_url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
     }
   }
 }
