@@ -7404,6 +7404,19 @@
       "news_url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
       "media_id": "17919272331329645",
       "published_at": "2026-12-13T11:03:30.687146+05:30"
+    },
+    "CAL-2026-12-13-1230-dsa": {
+      "id": "CAL-2026-12-13-1230-dsa",
+      "date": "2026-12-13",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 207,
+      "caption": "Falling Object with Air Resistance\n\nBEGINNER\u2019S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces.\n\nSource: NASA (nasa.gov) \u00b7 11 Dec 2026\nRead the full story: https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902651158522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-13T12:32:29.550745+05:30",
+      "news_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/"
     }
   }
 }
