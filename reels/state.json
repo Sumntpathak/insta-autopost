@@ -7384,9 +7384,11 @@
       "episode": 205,
       "caption": "Acorn Computers co-founder Chris Curry dies aged 80\n\nCurry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.\n\nSource: BBC News (bbc.co.uk) \u00b7 11 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17902622079522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-13T09:34:00.967141+05:30",
-      "news_url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss"
+      "news_url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+      "media_id": "17978567790175502",
+      "published_at": "2026-12-13T09:34:27.809357+05:30"
     }
   }
 }
