@@ -7655,6 +7655,19 @@
       "news_url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
       "media_id": "18661298953031764",
       "published_at": "2026-12-14T17:33:21.201767+05:30"
+    },
+    "CAL-2026-12-14-1830-automation": {
+      "id": "CAL-2026-12-14-1830-automation",
+      "date": "2026-12-14",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 223,
+      "caption": "The best games of 2026\n\nAny discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop\u2026\n\nSource: The Verge (theverge.com) \u00b7 14 Dec 2026\nRead the full story: https://www.theverge.com/entertainment/1048609/best-games-2026\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902901037522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-14T18:38:18.212125+05:30",
+      "news_url": "https://www.theverge.com/entertainment/1048609/best-games-2026"
     }
   }
 }
