@@ -7595,6 +7595,19 @@
       "news_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
       "media_id": "17960021649301195",
       "published_at": "2026-12-14T13:03:47.964326+05:30"
+    },
+    "CAL-2026-12-14-1230-dsa": {
+      "id": "CAL-2026-12-14-1230-dsa",
+      "date": "2026-12-14",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 219,
+      "caption": "Nintendo\u2019s Switch 2 Sports Resort bundle is $30 off for the holidays\n\nIf you\u2019re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you\u2019re in luck.\n\nSource: The Verge (theverge.com) \u00b7 13 Dec 2026\nRead the full story: https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902864569522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-14T14:18:22.803514+05:30",
+      "news_url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026"
     }
   }
 }
