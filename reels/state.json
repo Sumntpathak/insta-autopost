@@ -7681,6 +7681,19 @@
       "attempted_at": "2026-12-14T19:22:01.959914+05:30",
       "media_id": "18073008218685796",
       "published_at": "2026-12-14T19:22:08.773953+05:30"
+    },
+    "CAL-2026-12-14-2130-dsa": {
+      "id": "CAL-2026-12-14-2130-dsa",
+      "date": "2026-12-15",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 224,
+      "caption": "Apple CEO John Ternus says he uses AI \u2018many times a day,\u2019 and not just Siri\n\nIf you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was\u2026\n\nSource: The Verge (theverge.com) \u00b7 14 Dec 2026\nRead the full story: https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902953582522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-15T00:02:59.790281+05:30",
+      "news_url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview"
     }
   }
 }
