@@ -7550,6 +7550,19 @@
       "news_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
       "media_id": "18627311833064002",
       "published_at": "2026-12-14T06:33:36.568721+05:30"
+    },
+    "CAL-2026-12-14-0800-dsa": {
+      "id": "CAL-2026-12-14-0800-dsa",
+      "date": "2026-12-14",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 216,
+      "caption": "Justice made more music for GTA VI than the rest of their albums combined\n\nJustice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume.\n\nSource: The Verge (theverge.com) \u00b7 14 Dec 2026\nRead the full story: https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17902812660522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-14T08:02:56.655197+05:30",
+      "news_url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
     }
   }
 }
