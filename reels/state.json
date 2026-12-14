@@ -7676,9 +7676,11 @@
       "date": "2026-12-14",
       "scene": "technology-brief",
       "caption": "Asia in Seven Headlines | 14 December 2026\n\nPolicy, business and community developments across seven newspapers.\n\nTimes are local to each publisher. AI editorial illustrations.\n\nSources\nhttps://www.japantimes.co.jp/news/2026/12/14/japan/politics/koizumi-sdf-special-defense-inspection/\nhttps://www.koreaherald.com/article/10968906\nhttps://www.scmp.com/news/hong-kong/politics/article/3378032/hong-kong-lawmaker-defends-shorter-scrutiny-time-over-hk168b-funds-51-projects\nhttps://www.straitstimes.com/asia/east-asia/earthquake-in-northwest-china-kills-14-chinese-state-media-reports\nhttps://indianexpress.com/article/india/narendra-modi-andy-burnham-meeting-india-uk-trade-target-2030-11005152/\nhttps://www.thejakartapost.com/indonesia/2026/12/14/free-university-tuition-push-risks-widening-education-gap\nhttps://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
-      "status": "publishing",
+      "status": "published",
       "container_id": "17902909953522936",
-      "attempted_at": "2026-12-14T19:22:01.959914+05:30"
+      "attempted_at": "2026-12-14T19:22:01.959914+05:30",
+      "media_id": "18073008218685796",
+      "published_at": "2026-12-14T19:22:08.773953+05:30"
     }
   }
 }
