@@ -7841,9 +7841,11 @@
       "episode": 234,
       "caption": "Apple\u2019s messy compliance with Russia sanctions hits developers who left country\n\nApple ignores citizenship, requires developers to remove apps to reinstate accounts.\n\nSource: Ars Technica (arstechnica.com) \u00b7 15 Dec 2026\nRead the full story: https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17903084604522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-15T18:32:55.082783+05:30",
-      "news_url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
+      "news_url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+      "media_id": "18152492977571923",
+      "published_at": "2026-12-15T18:33:30.434261+05:30"
     }
   }
 }
