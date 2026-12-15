@@ -7831,6 +7831,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
       "media_id": "18020395673987267",
       "published_at": "2026-12-15T17:04:24.562649+05:30"
+    },
+    "CAL-2026-12-15-1830-automation": {
+      "id": "CAL-2026-12-15-1830-automation",
+      "date": "2026-12-15",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 234,
+      "caption": "Apple\u2019s messy compliance with Russia sanctions hits developers who left country\n\nApple ignores citizenship, requires developers to remove apps to reinstate accounts.\n\nSource: Ars Technica (arstechnica.com) \u00b7 15 Dec 2026\nRead the full story: https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903084604522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-15T18:32:55.082783+05:30",
+      "news_url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
     }
   }
 }
