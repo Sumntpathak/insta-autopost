@@ -7816,6 +7816,19 @@
       "news_url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
       "media_id": "17920146726500088",
       "published_at": "2026-12-15T15:34:51.914009+05:30"
+    },
+    "CAL-2026-12-15-1700-dsa": {
+      "id": "CAL-2026-12-15-1700-dsa",
+      "date": "2026-12-15",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 233,
+      "caption": "Dangerous AI incident could be weeks away, warns PM\n\nAndy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.\n\nSource: BBC News (bbc.co.uk) \u00b7 15 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903070396522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-15T17:03:18.363350+05:30",
+      "news_url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
     }
   }
 }
