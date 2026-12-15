@@ -7872,6 +7872,19 @@
       "attempted_at": "2026-12-15T20:05:36.154072+05:30",
       "media_id": "18034147847862142",
       "published_at": "2026-12-15T20:05:43.142835+05:30"
+    },
+    "CAL-2026-12-15-2130-dsa": {
+      "id": "CAL-2026-12-15-2130-dsa",
+      "date": "2026-12-16",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 236,
+      "caption": "Google\u2019s Lyria 4 lays out a song\u2019s structure before generating it\n\nLyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse\u2026\n\nSource: The Verge (theverge.com) \u00b7 15 Dec 2026\nRead the full story: https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903138070522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-16T00:03:34.905323+05:30",
+      "news_url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
     }
   }
 }
