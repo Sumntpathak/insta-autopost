@@ -7856,9 +7856,11 @@
       "episode": 235,
       "caption": "Hubble Reveals the Darker Side of Star Formation\n\nThis Hubble image features a rarely seen site of star formation, the Coalsack Nebula.\n\nSource: NASA (science.nasa.gov) \u00b7 15 Dec 2026\nRead the full story: https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17903098683522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-15T20:03:19.456355+05:30",
-      "news_url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
+      "news_url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "media_id": "18502052767109337",
+      "published_at": "2026-12-15T20:03:51.210026+05:30"
     }
   }
 }
