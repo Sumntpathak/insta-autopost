@@ -7846,6 +7846,19 @@
       "news_url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
       "media_id": "18152492977571923",
       "published_at": "2026-12-15T18:33:30.434261+05:30"
+    },
+    "CAL-2026-12-15-2000-news": {
+      "id": "CAL-2026-12-15-2000-news",
+      "date": "2026-12-15",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 235,
+      "caption": "Hubble Reveals the Darker Side of Star Formation\n\nThis Hubble image features a rarely seen site of star formation, the Coalsack Nebula.\n\nSource: NASA (science.nasa.gov) \u00b7 15 Dec 2026\nRead the full story: https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903098683522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-15T20:03:19.456355+05:30",
+      "news_url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
     }
   }
 }
