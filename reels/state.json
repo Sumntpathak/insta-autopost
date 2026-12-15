@@ -7736,9 +7736,11 @@
       "episode": 227,
       "caption": "NASA Invites Media to Boeing\u2019s Starliner Launch\n\nMedia accreditation now is open for the launch of NASA\u2019s Boeing Starliner-1 mission to the International Space Station.\n\nSource: NASA (nasa.gov) \u00b7 15 Dec 2026\nRead the full story: https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17903005302522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-15T08:02:49.021332+05:30",
-      "news_url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/"
+      "news_url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "media_id": "18224029351348064",
+      "published_at": "2026-12-15T08:03:26.158424+05:30"
     }
   }
 }
