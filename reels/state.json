@@ -7947,6 +7947,19 @@
       "news_url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
       "media_id": "18651184075037008",
       "published_at": "2026-12-16T09:33:08.073669+05:30"
+    },
+    "CAL-2026-12-16-1100-news": {
+      "id": "CAL-2026-12-16-1100-news",
+      "date": "2026-12-16",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 241,
+      "caption": "Watch: Trying out South Korea's free official AI chatbot\n\nSeoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.\n\nSource: BBC News (bbc.co.uk) \u00b7 16 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903217798522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-16T11:02:36.567513+05:30",
+      "news_url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
     }
   }
 }
