@@ -7902,6 +7902,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
       "media_id": "18031253702946083",
       "published_at": "2026-12-16T01:09:26.577745+05:30"
+    },
+    "CAL-2026-12-16-0630-news": {
+      "id": "CAL-2026-12-16-0630-news",
+      "date": "2026-12-16",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 238,
+      "caption": "FDA approves unproven blood test for multiple cancers; experts wary\n\nThe $800 test raises concerns about scary false positives and dangerous false negatives.\n\nSource: Ars Technica (arstechnica.com) \u00b7 16 Dec 2026\nRead the full story: https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903175912522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-16T06:33:05.703915+05:30",
+      "news_url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
     }
   }
 }
