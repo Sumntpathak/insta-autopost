@@ -7962,6 +7962,19 @@
       "news_url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
       "media_id": "18119978555038636",
       "published_at": "2026-12-16T11:03:12.674130+05:30"
+    },
+    "CAL-2026-12-16-1230-dsa": {
+      "id": "CAL-2026-12-16-1230-dsa",
+      "date": "2026-12-16",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 242,
+      "caption": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge\n\nCases of the parasitic flies have tripled since the start of November.\n\nSource: Ars Technica (arstechnica.com) \u00b7 16 Dec 2026\nRead the full story: https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903230734522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-16T12:33:18.862024+05:30",
+      "news_url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/"
     }
   }
 }
