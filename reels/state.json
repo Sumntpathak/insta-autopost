@@ -7992,6 +7992,19 @@
       "news_url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
       "media_id": "18092640617306731",
       "published_at": "2026-12-16T14:04:31.666966+05:30"
+    },
+    "CAL-2026-12-16-1530-news": {
+      "id": "CAL-2026-12-16-1530-news",
+      "date": "2026-12-16",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 244,
+      "caption": "Gemini\u2019s computer use is now free on Mac\n\nGoogle says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.\n\nSource: The Verge (theverge.com) \u00b7 16 Dec 2026\nRead the full story: https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903250324522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-16T15:33:44.332756+05:30",
+      "news_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
     }
   }
 }
