@@ -8037,6 +8037,15 @@
       "news_url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
       "media_id": "18124423556078252",
       "published_at": "2026-12-16T18:34:15.903818+05:30"
+    },
+    "ASIA-20261216": {
+      "id": "ASIA-20261216",
+      "date": "2026-12-16",
+      "scene": "technology-brief",
+      "caption": "Asia in Seven Headlines | 16 December 2026\n\nPolicy, business and community developments across seven newspapers.\n\nTimes are local to each publisher. AI editorial illustrations.\n\nSources\nhttps://www.japantimes.co.jp/business/2026/12/16/economy/taxi-ai-human-interaction/\nhttps://www.koreaherald.com/article/10971556\nhttps://www.scmp.com/news/hong-kong/transport/article/3378328/sun-hung-kai-led-consortium-wins-bid-hk33-billion-kai-tak-monorail\nhttps://www.straitstimes.com/singapore/politics/spore-canada-to-strengthen-economic-ties-during-pm-wong-visit-to-ottawa\nhttps://indianexpress.com/article/political-pulse/akhilesh-yadav-samajwadi-party-pda-ayodhya-obc-outreach-bjp-up-11008342/\nhttps://www.thejakartapost.com/indonesia/2026/12/16/phasing-out-fossil-fuels-impossible-for-indonesia-environment-minister\nhttps://www.dawn.com/news/2051644/sbp-receives-12bn-disbursement-from-imf",
+      "status": "publishing",
+      "container_id": "17903283567522936",
+      "attempted_at": "2026-12-16T19:33:20.291525+05:30"
     }
   }
 }
