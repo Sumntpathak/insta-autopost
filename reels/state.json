@@ -8243,6 +8243,19 @@
       "news_url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
       "media_id": "17921235240471075",
       "published_at": "2026-12-18T00:03:49.322247+05:30"
+    },
+    "CAL-2026-12-17-2300-automation": {
+      "id": "CAL-2026-12-17-2300-automation",
+      "date": "2026-12-18",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 260,
+      "caption": "The latest MacBook Air is now as cheap as it was on Black Friday\n\nApple\u2019s MacBook Neo might be tempting now that it\u2019s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project\u2026\n\nSource: The Verge (theverge.com) \u00b7 18 Dec 2026\nRead the full story: https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903517342522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-18T01:08:13.117425+05:30",
+      "news_url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale"
     }
   }
 }
