@@ -8178,9 +8178,11 @@
       "episode": 255,
       "caption": "Terra\u2019s Parting Shot\n\nThe NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth\u2019s land, oceans, and atmosphere.\n\nSource: NASA (science.nasa.gov) \u00b7 17 Dec 2026\nRead the full story: https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17903428095522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-17T15:33:24.501258+05:30",
-      "news_url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
+      "news_url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "media_id": "18083557304565455",
+      "published_at": "2026-12-17T15:34:25.584801+05:30"
     }
   }
 }
