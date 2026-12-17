@@ -8168,6 +8168,19 @@
       "news_url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
       "media_id": "18130807153903333",
       "published_at": "2026-12-17T14:04:12.831600+05:30"
+    },
+    "CAL-2026-12-17-1530-news": {
+      "id": "CAL-2026-12-17-1530-news",
+      "date": "2026-12-17",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 255,
+      "caption": "Terra\u2019s Parting Shot\n\nThe NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth\u2019s land, oceans, and atmosphere.\n\nSource: NASA (science.nasa.gov) \u00b7 17 Dec 2026\nRead the full story: https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903428095522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-17T15:33:24.501258+05:30",
+      "news_url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
     }
   }
 }
