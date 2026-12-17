@@ -8238,9 +8238,11 @@
       "episode": 259,
       "caption": "Northern Coalsack Nebula\n\nThis new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation.\n\nSource: NASA (nasa.gov) \u00b7 17 Dec 2026\nRead the full story: https://www.nasa.gov/image-article/northern-coalsack-nebula/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17903510811522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-18T00:03:09.071469+05:30",
-      "news_url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
+      "news_url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "media_id": "17921235240471075",
+      "published_at": "2026-12-18T00:03:49.322247+05:30"
     }
   }
 }
