@@ -8153,6 +8153,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "media_id": "17916174750575199",
       "published_at": "2026-12-17T12:33:57.164584+05:30"
+    },
+    "CAL-2026-12-17-1400-automation": {
+      "id": "CAL-2026-12-17-1400-automation",
+      "date": "2026-12-17",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 254,
+      "caption": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools\n\nUS tech firms found Russian recruiters using their AI and social media tools.\n\nSource: Ars Technica (arstechnica.com) \u00b7 17 Dec 2026\nRead the full story: https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903415738522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-17T14:03:27.485169+05:30",
+      "news_url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
     }
   }
 }
