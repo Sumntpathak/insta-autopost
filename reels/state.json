@@ -8213,6 +8213,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
       "media_id": "18240830545320501",
       "published_at": "2026-12-17T18:34:12.126209+05:30"
+    },
+    "CAL-2026-12-17-2000-news": {
+      "id": "CAL-2026-12-17-2000-news",
+      "date": "2026-12-17",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 258,
+      "caption": "Hands-on with Microsoft\u2019s faster, lighter, Rust-based Xbox PC app\n\nMicrosoft\u2019s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.\n\nSource: Ars Technica (arstechnica.com) \u00b7 17 Dec 2026\nRead the full story: https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903471073522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-17T20:03:11.157714+05:30",
+      "news_url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
     }
   }
 }
