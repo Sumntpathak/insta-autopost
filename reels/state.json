@@ -8358,9 +8358,11 @@
       "episode": 267,
       "caption": "Perseverance Update: The Martian Graffiti Artist\n\nWritten by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh\u2026\n\nSource: NASA (science.nasa.gov) \u00b7 18 Dec 2026\nRead the full story: https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17903627622522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-18T15:33:09.982496+05:30",
-      "news_url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/"
+      "news_url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "media_id": "18128540857905680",
+      "published_at": "2026-12-18T15:33:45.647196+05:30"
     }
   }
 }
