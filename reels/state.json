@@ -8588,6 +8588,19 @@
       "news_url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
       "media_id": "18206228158337204",
       "published_at": "2026-12-19T20:04:01.133453+05:30"
+    },
+    "CAL-2026-12-19-2130-dsa": {
+      "id": "CAL-2026-12-19-2130-dsa",
+      "date": "2026-12-20",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 283,
+      "caption": "NASA-Supported Mission to Test Cryogenic Propellant Technologies\n\nAn upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.\n\nSource: NASA (nasa.gov) \u00b7 19 Dec 2026\nRead the full story: https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903914863522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-20T00:03:17.409090+05:30",
+      "news_url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
     }
   }
 }
