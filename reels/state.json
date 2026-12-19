@@ -8553,9 +8553,11 @@
       "episode": 280,
       "caption": "ChatGPT\u2019s Skydive voice control is now on Windows\n\nOpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI\u2026\n\nSource: The Verge (theverge.com) \u00b7 19 Dec 2026\nRead the full story: https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17903841051522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-19T17:03:22.822967+05:30",
-      "news_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      "news_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "media_id": "18110177759004509",
+      "published_at": "2026-12-19T17:03:52.772540+05:30"
     }
   }
 }
