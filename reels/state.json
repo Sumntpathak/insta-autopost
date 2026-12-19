@@ -8528,6 +8528,19 @@
       "news_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
       "media_id": "18014567981778086",
       "published_at": "2026-12-19T14:03:19.485105+05:30"
+    },
+    "CAL-2026-12-19-1530-news": {
+      "id": "CAL-2026-12-19-1530-news",
+      "date": "2026-12-19",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 279,
+      "caption": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released\n\nThe National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations \u2013 SmallSat Technology Partnerships\u2026\n\nSource: NASA (nasa.gov) \u00b7 19 Dec 2026\nRead the full story: https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903826993522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-19T15:33:18.228664+05:30",
+      "news_url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
     }
   }
 }
