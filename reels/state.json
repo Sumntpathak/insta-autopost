@@ -8558,6 +8558,19 @@
       "news_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
       "media_id": "18110177759004509",
       "published_at": "2026-12-19T17:03:52.772540+05:30"
+    },
+    "CAL-2026-12-19-1830-automation": {
+      "id": "CAL-2026-12-19-1830-automation",
+      "date": "2026-12-19",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 281,
+      "caption": "Amazon versus Walmart \u2013 the race for faster delivery\n\nThe two retail giants are investing billions of dollars in speeding up delivery.\n\nSource: BBC News (bbc.co.uk) \u00b7 18 Dec 2026\nRead the full story: https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903859051522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-19T18:32:33.245206+05:30",
+      "news_url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
     }
   }
 }
