@@ -8543,6 +8543,19 @@
       "news_url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
       "media_id": "18039380288889526",
       "published_at": "2026-12-19T15:34:14.846686+05:30"
+    },
+    "CAL-2026-12-19-1700-dsa": {
+      "id": "CAL-2026-12-19-1700-dsa",
+      "date": "2026-12-19",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 280,
+      "caption": "ChatGPT\u2019s Skydive voice control is now on Windows\n\nOpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI\u2026\n\nSource: The Verge (theverge.com) \u00b7 19 Dec 2026\nRead the full story: https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903841051522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-19T17:03:22.822967+05:30",
+      "news_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     }
   }
 }
