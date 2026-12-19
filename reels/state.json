@@ -8513,6 +8513,19 @@
       "news_url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
       "media_id": "17993575058875450",
       "published_at": "2026-12-19T12:34:13.005134+05:30"
+    },
+    "CAL-2026-12-19-1400-automation": {
+      "id": "CAL-2026-12-19-1400-automation",
+      "date": "2026-12-19",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 278,
+      "caption": "PBS station learned \u201cimportant lessons\u201d after losing access to 50TB of data\n\nNine PBS couldn't access the data after its cloud service provider ghosted it.\n\nSource: Ars Technica (arstechnica.com) \u00b7 19 Dec 2026\nRead the full story: https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17903815944522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-19T14:02:43.712251+05:30",
+      "news_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
     }
   }
 }
