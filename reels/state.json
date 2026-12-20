@@ -8663,6 +8663,19 @@
       "news_url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
       "media_id": "18173251516470098",
       "published_at": "2026-12-20T09:33:28.704711+05:30"
+    },
+    "CAL-2026-12-20-1100-news": {
+      "id": "CAL-2026-12-20-1100-news",
+      "date": "2026-12-20",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 288,
+      "caption": "The Verge\u2019s 2026 holiday gift guide for kids\n\nBuying a great gift for a friend or loved one can be tricky, but kids can be even harder.\n\nSource: The Verge (theverge.com) \u00b7 19 Dec 2026\nRead the full story: https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17904005865522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-20T11:03:23.418295+05:30",
+      "news_url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
     }
   }
 }
