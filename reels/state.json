@@ -8768,6 +8768,19 @@
       "news_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
       "media_id": "18123298759970585",
       "published_at": "2026-12-20T20:04:35.560303+05:30"
+    },
+    "CAL-2026-12-20-2130-dsa": {
+      "id": "CAL-2026-12-20-2130-dsa",
+      "date": "2026-12-21",
+      "scene": "news",
+      "collection": "shipstack-news",
+      "seconds": 15,
+      "episode": 295,
+      "caption": "The Verge\u2019s 2026 holiday gift guide\n\nGift-giving isn't just about grabbing something solid under a determined spending limit.\n\nSource: The Verge (theverge.com) \u00b7 20 Dec 2026\nRead the full story: https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
+      "container_id": "17904156021522936",
+      "status": "publishing",
+      "attempted_at": "2026-12-21T00:02:36.050629+05:30",
+      "news_url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
     }
   }
 }
