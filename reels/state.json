@@ -8763,9 +8763,11 @@
       "episode": 294,
       "caption": "Here's the roadmap for Starship's first flight from Florida's Space Coast\n\nFueling tests, engine integration, static fires, and another transoceanic shipment await.\n\nSource: Ars Technica (arstechnica.com) \u00b7 19 Dec 2026\nRead the full story: https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17904097539522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-20T20:03:28.612043+05:30",
-      "news_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+      "news_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "media_id": "18123298759970585",
+      "published_at": "2026-12-20T20:04:35.560303+05:30"
     }
   }
 }
