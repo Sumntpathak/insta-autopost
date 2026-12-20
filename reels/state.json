@@ -8658,9 +8658,11 @@
       "episode": 287,
       "caption": "NASA Takes Quantum Communications to Skies\n\nIn a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a\u2026\n\nSource: NASA (nasa.gov) \u00b7 19 Dec 2026\nRead the full story: https://www.nasa.gov/aeronautics/quantum-communications-first/\n\nFollow for daily tech news.\n\nShipStack Tech News \u00b7 @shipstack_\n#technews #technology #news #science #ai",
       "container_id": "17903993112522936",
-      "status": "publishing",
+      "status": "published",
       "attempted_at": "2026-12-20T09:33:04.599124+05:30",
-      "news_url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+      "news_url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "media_id": "18173251516470098",
+      "published_at": "2026-12-20T09:33:28.704711+05:30"
     }
   }
 }
